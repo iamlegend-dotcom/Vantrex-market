@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deposit — Vantrex Market</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="Send crypto assets to your secure Vantrex Market deposit address."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/dash-enhance.css" />
+  </head>
+
+  <body data-page="deposit">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="dash-shell">
+      <!-- ============================================================
+       SIDEBAR
+       ============================================================ -->
+      <aside
+        class="dash-sidebar"
+        id="dashSidebar"
+        aria-label="Dashboard navigation"
+      >
+        <div class="dash-sidebar__head">
+          <a
+            class="logo logo--footer"
+            href="dashboard.html"
+            aria-label="Vantrex Market — Dashboard"
+          >
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30">
+                <rect
+                  x="1.25"
+                  y="1.25"
+                  width="29.5"
+                  height="29.5"
+                  rx="9"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  opacity=".35"
+                />
+                <path
+                  d="M9.5 11.5 16 22.5l6.5-11"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="16" cy="22.5" r="1.9" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="logo__text">Vantrex<em>Market</em></span>
+          </a>
+          <button
+            type="button"
+            class="dash-sidebar__close"
+            data-dash-close
+            aria-label="Close menu"
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M3 3l10 10M13 3L3 13"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- User Identity Snippet -->
+        <div class="dash-sidebar__user">
+          <div class="dash-sidebar__avatar" aria-hidden="true">VX</div>
+          <div class="dash-sidebar__meta">
+            <span class="dash-sidebar__name">My account</span>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="dash-nav" aria-label="Dashboard sections">
+          <div class="dash-nav__group">
+            <span class="dash-nav__label">Overview</span>
+            <ul>
+              <li>
+                <a href="dashboard.html" data-page-link="dashboard">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <rect
+                      x="2.5"
+                      y="2.5"
+                      width="6.5"
+                      height="6.5"
+                      rx="1.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <rect
+                      x="11"
+                      y="2.5"
+                      width="6.5"
+                      height="6.5"
+                      rx="1.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <rect
+                      x="2.5"
+                      y="11"
+                      width="6.5"
+                      height="6.5"
+                      rx="1.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <rect
+                      x="11"
+                      y="11"
+                      width="6.5"
+                      height="6.5"
+                      rx="1.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                  </svg>
+                  Dashboard
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="dash-nav__group">
+            <span class="dash-nav__label">Invest</span>
+            <ul>
+              <li>
+                <a href="my-packages.html" data-page-link="my-packages">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path
+                      d="m10 2 7.5 3.8v8.4L10 18 2.5 14.2V5.8L10 2Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="m2.5 5.8 7.5 3.8 7.5-3.8M10 18V9.6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  My Investments
+                </a>
+              </li>
+              <li>
+                <a href="deposit.html" data-page-link="deposit">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path
+                      d="M10 3v10m-4-4 4 4 4-4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M3.5 16.5h13"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  Deposit
+                </a>
+              </li>
+              <li>
+                <a href="withdraw.html" data-page-link="withdraw">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path
+                      d="M10 17V7m-4 4 4-4 4 4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M3.5 3.5h13"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  Withdraw
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="dash-nav__group">
+            <span class="dash-nav__label">Account</span>
+            <ul>
+              <li>
+                <a href="kyc.html" data-page-link="kyc">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path
+                      d="M10 2 3.5 4.6v5.1c0 3.9 2.7 7.1 6.5 8.3 3.8-1.2 6.5-4.4 6.5-8.3V4.6L10 2Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="m7.2 10.1 2 2 3.6-3.9"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  KYC Verification
+                </a>
+              </li>
+              <li>
+                <a href="profile.html" data-page-link="profile">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <circle
+                      cx="10"
+                      cy="7"
+                      r="3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <path
+                      d="M3.5 17c0-3.4 2.9-5.5 6.5-5.5s6.5 2.1 6.5 5.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  Profile &amp; Security
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="dash-sidebar__foot">
+          <a href="auth.html">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M6 14H3.5A1.5 1.5 0 0 1 2 12.5v-9A1.5 1.5 0 0 1 3.5 2H6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="m10 5 3 3-3 3M13 8H6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Log out
+          </a>
+        </div>
+      </aside>
+
+      <!-- Mobile drawer backdrop -->
+      <div class="dash-backdrop" data-dash-backdrop hidden></div>
+
+      <!-- ============================================================
+       BODY — Topbar & Main
+       ============================================================ -->
+      <div class="dash-body">
+        <!-- Topbar -->
+        <header class="dash-topbar">
+          <button
+            type="button"
+            class="dash-menu-btn"
+            data-dash-open
+            aria-expanded="false"
+            aria-controls="dashSidebar"
+            aria-label="Open menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+
+          <div
+            class="dash-strip"
+            data-ticker
+            role="group"
+            aria-label="Indicative market prices"
+          >
+            <span
+              class="dash-strip__item"
+              data-coin
+              data-price="67412.50"
+              data-change="1.84"
+              ><b class="ticker__sym">BTC</b
+              ><span class="ticker__price" data-price>&mdash;</span
+              ><span class="ticker__change" data-change>&mdash;</span></span
+            >
+            <span
+              class="dash-strip__item"
+              data-coin
+              data-price="3512.80"
+              data-change="0.62"
+              ><b class="ticker__sym">ETH</b
+              ><span class="ticker__price" data-price>&mdash;</span
+              ><span class="ticker__change" data-change>&mdash;</span></span
+            >
+            <span
+              class="dash-strip__item"
+              data-coin
+              data-price="164.22"
+              data-change="-0.94"
+              ><b class="ticker__sym">SOL</b
+              ><span class="ticker__price" data-price>&mdash;</span
+              ><span class="ticker__change" data-change>&mdash;</span></span
+            >
+          </div>
+          <div class="dash-topbar__spacer"></div>
+
+          <button type="button" class="btn--wallet" data-wallet-open>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect
+                x="2.5"
+                y="4.5"
+                width="15"
+                height="11"
+                rx="2"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <path
+                d="M14.5 10a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"
+                fill="currentColor"
+              />
+              <path d="M2.5 8h15" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            Connect Wallet
+          </button>
+
+          <button type="button" class="dash-bell" aria-label="Notifications">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path
+                d="M5 8a5 5 0 0 1 10 0c0 4 1.5 5.5 1.5 5.5h-13S5 12 5 8Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8 16.5a2 2 0 0 0 4 0"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span class="dash-bell__dot" aria-hidden="true"></span>
+          </button>
+
+          <a class="dash-user" href="profile.html" aria-label="Account profile">
+            <span class="dash-user__avatar" aria-hidden="true">VX</span>
+            <span class="dash-user__name">My account</span>
+          </a>
+        </header>
+
+        <!-- Main Content -->
+        <main class="dash-main" id="main">
+          <div class="page-head">
+            <div>
+              <h1>Deposit Funds</h1>
+              <p>
+                Select your asset to generate an assigned on-chain deposit
+                address.
+              </p>
+            </div>
+            <div class="page-head__actions">
+              <a class="btn btn--ghost" href="withdraw.html">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M8 13V6m-3 3 3-3 3 3"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M3 3h10"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                Withdraw
+              </a>
+              <a class="btn btn--ghost" href="dashboard.html">Overview</a>
+            </div>
+          </div>
+
+          <!-- data-deposit activates transaction.js -->
+          <div class="tx-layout" data-deposit>
+            <!-- FORM STATE -->
+            <section class="card" data-tx-form>
+              <header class="card__head">
+                <div>
+                  <h2 class="card__title">Choose Asset &amp; Network</h2>
+                  <p class="card__sub">
+                    Select the cryptocurrency you want to transfer into your
+                    account
+                  </p>
+                </div>
+                <span class="badge badge--plain u-teal">Instant Routing</span>
+              </header>
+
+              <div class="card__body">
+                <!-- Asset picker -->
+                <div
+                  class="asset-picker"
+                  role="group"
+                  aria-label="Choose deposit asset"
+                >
+                  <button
+                    type="button"
+                    class="asset-option"
+                    data-asset="BTC"
+                    aria-pressed="true"
+                  >
+                    <span class="asset-option__badge" aria-hidden="true">
+                      <svg viewBox="0 0 32 32" width="100%" height="100%">
+                        <circle cx="16" cy="16" r="16" fill="#F7931A" />
+                        <path
+                          fill="#FFF"
+                          d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.114-.92-.22-1.385-.326l.695-2.783-1.728-.431-.709 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.535 2.15-4.156.988-5.328.696l.95-3.813c1.172.292 4.929.872 4.378 3.117zm.536-5.57c-.487 1.953-3.495.96-4.47.717l.86-3.45c.976.244 4.114.7 3.61 2.733z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="asset-option__meta">
+                      <span class="asset-option__sym">BTC</span>
+                      <span class="asset-option__net">Bitcoin</span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="asset-option"
+                    data-asset="ETH"
+                    aria-pressed="false"
+                  >
+                    <span class="asset-option__badge" aria-hidden="true">
+                      <svg viewBox="0 0 32 32" width="100%" height="100%">
+                        <circle cx="16" cy="16" r="16" fill="#627EEA" />
+                        <g fill="#FFF" fill-rule="nonzero">
+                          <path fill-opacity=".6" d="M16 4v8.87l7.495 3.35z" />
+                          <path d="M16 4L8.5 16.22l7.5-3.35z" />
+                          <path
+                            fill-opacity=".6"
+                            d="M16 21.968v6.027L23.5 17.616z"
+                          />
+                          <path d="M16 27.995v-6.028L8.5 17.616z" />
+                          <path
+                            fill-opacity=".2"
+                            d="M16 20.573l7.495-4.353L16 12.87z"
+                          />
+                          <path
+                            fill-opacity=".6"
+                            d="M8.5 16.22l7.5 4.353V12.87z"
+                          />
+                        </g>
+                      </svg>
+                    </span>
+                    <span class="asset-option__meta">
+                      <span class="asset-option__sym">ETH</span>
+                      <span class="asset-option__net">Ethereum</span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="asset-option"
+                    data-asset="USDC"
+                    aria-pressed="false"
+                  >
+                    <span class="asset-option__badge" aria-hidden="true">
+                      <svg viewBox="0 0 32 32" width="100%" height="100%">
+                        <circle cx="16" cy="16" r="16" fill="#2775CA" />
+                        <path
+                          fill="#FFF"
+                          d="M16 6a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18.333A8.333 8.333 0 1 1 16 7.667a8.333 8.333 0 0 1 0 16.666z"
+                        />
+                        <path
+                          fill="#FFF"
+                          d="M17.25 10.5v1.28c1.65.25 2.65 1.25 2.7 2.62h-1.7c-.05-.8-.65-1.3-1.6-1.3-.95 0-1.5.5-1.5 1.15 0 .7.5 1 1.6 1.3 1.95.55 3.1 1.2 3.1 2.95 0 1.5-1.15 2.5-2.6 2.7v1.3h-1.5v-1.3c-1.8-.25-2.85-1.35-2.9-2.75h1.75c.05.9.75 1.45 1.75 1.45 1.05 0 1.65-.55 1.65-1.25 0-.75-.55-1.1-1.75-1.4-1.9-.5-2.95-1.25-2.95-2.85 0-1.4 1.1-2.4 2.45-2.65V10.5h1.5z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="asset-option__meta">
+                      <span class="asset-option__sym">USDC</span>
+                      <span class="asset-option__net">ERC-20</span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="asset-option"
+                    data-asset="SOL"
+                    aria-pressed="false"
+                  >
+                    <span class="asset-option__badge" aria-hidden="true">
+                      <svg viewBox="0 0 32 32" width="100%" height="100%">
+                        <defs>
+                          <linearGradient
+                            id="solDepGrad"
+                            x1="0%"
+                            y1="0%"
+                            x2="100%"
+                            y2="100%"
+                          >
+                            <stop offset="0%" stop-color="#00FFA3" />
+                            <stop offset="100%" stop-color="#DC1FFF" />
+                          </linearGradient>
+                        </defs>
+                        <circle cx="16" cy="16" r="16" fill="#13131A" />
+                        <path
+                          fill="url(#solDepGrad)"
+                          d="M8.7 18.7a.8.8 0 0 1 .57-.24h13.9a.4.4 0 0 1 .29.68l-2.4 2.4a.8.8 0 0 1-.57.24H6.6a.4.4 0 0 1-.29-.68l2.4-2.4zm0-8.2a.8.8 0 0 1 .57-.24h13.9a.4.4 0 0 1 .29.68l-2.4 2.4a.8.8 0 0 1-.57.24H6.6a.4.4 0 0 1-.29-.68l2.4-2.4zm14.6 4.1a.8.8 0 0 1-.57.24H8.8a.4.4 0 0 1-.29-.68l2.4-2.4a.8.8 0 0 1 .57-.24h13.9a.4.4 0 0 1 .29.68l-2.4 2.4z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="asset-option__meta">
+                      <span class="asset-option__sym">SOL</span>
+                      <span class="asset-option__net">Solana</span>
+                    </span>
+                  </button>
+                </div>
+
+                <!-- Warning notice (populated by transaction.js) -->
+                <div
+                  class="callout-warn"
+                  data-asset-warning
+                  role="note"
+                  style="margin-bottom: var(--space-5)"
+                ></div>
+
+                <!-- Address and QR panel -->
+                <div class="address-panel">
+                  <div>
+                    <div class="qr-wrap" data-qr aria-hidden="true"></div>
+                    <span class="qr-note"
+                      >Scan this QR code with your mobile wallet app to complete
+                      the deposit.</span
+                    >
+                  </div>
+
+                  <div class="address-info">
+                    <div>
+                      <span class="address-info__label" data-address-label
+                        >Your BTC Deposit Address</span
+                      >
+                      <div class="address-info__value">
+                        <code data-address>—</code>
+                        <button
+                          type="button"
+                          class="copy-btn"
+                          data-copy
+                          aria-label="Copy address to clipboard"
+                        >
+                          <svg viewBox="0 0 12 12" aria-hidden="true">
+                            <rect
+                              x="3.5"
+                              y="3.5"
+                              width="6"
+                              height="6"
+                              rx="1"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.3"
+                            />
+                            <path
+                              d="M8 3.5V2.5a1 1 0 0 0-1-1H2.5a1 1 0 0 0-1 1V7a1 1 0 0 0 1 1h1"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.3"
+                            />
+                          </svg>
+                          Copy
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Parameters summary -->
+                    <div class="fee-summary">
+                      <div class="fee-summary__row">
+                        <span class="fee-summary__label">Network</span>
+                        <span class="fee-summary__value" data-network>—</span>
+                      </div>
+                      <div class="fee-summary__row">
+                        <span class="fee-summary__label">Minimum Deposit</span>
+                        <span class="fee-summary__value" data-minimum>—</span>
+                      </div>
+                      <div class="fee-summary__row">
+                        <span class="fee-summary__label"
+                          >Expected Confirmations</span
+                        >
+                        <span class="fee-summary__value" data-confirm-time
+                          >—</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  class="btn btn--primary btn--lg btn--block"
+                  data-tx-sent
+                  style="margin-top: var(--space-5)"
+                >
+                  Confirm Deposit Broadcast
+                </button>
+              </div>
+            </section>
+
+            <!-- CONFIRMATION STATE -->
+            <section class="card" data-tx-confirm hidden>
+              <div class="confirm-state">
+                <span class="confirm-state__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20">
+                    <path
+                      d="M5 10.5 8.5 14 15 7"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <h2>Awaiting Network Confirmation</h2>
+                <p>
+                  Your transaction has been submitted for network confirmation.
+                  Funds will be credited automatically to your account as soon
+                  as the required block confirmations are verified on-chain.
+                </p>
+
+                <div class="confirm-summary">
+                  <div class="confirm-summary__row">
+                    <span class="confirm-summary__label">Asset</span>
+                    <span class="confirm-summary__value" data-summary-asset
+                      >—</span
+                    >
+                  </div>
+                  <div class="confirm-summary__row">
+                    <span class="confirm-summary__label">Address</span>
+                    <span class="confirm-summary__value"
+                      ><code data-summary-address>—</code></span
+                    >
+                  </div>
+                  <div class="confirm-summary__row">
+                    <span class="confirm-summary__label">Status</span>
+                    <span class="confirm-summary__value">
+                      <span class="badge badge--pending">Awaiting Network</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="confirm-state__actions">
+                  <button type="button" class="btn btn--ghost" data-tx-reset>
+                    Deposit Another Asset
+                  </button>
+                  <a class="btn btn--primary" href="dashboard.html"
+                    >Return to Dashboard</a
+                  >
+                </div>
+              </div>
+            </section>
+
+            <!-- SIDE STACK: HOW-TO & RECENT -->
+            <aside class="side-stack">
+              <section class="card">
+                <header class="card__head">
+                  <h2 class="card__title">How Deposits Work</h2>
+                </header>
+                <ol class="how-list">
+                  <li>
+                    <div>
+                      <b>Select your asset and network</b>
+                      Verify that the selected network matches the network you
+                      are sending from to prevent asset loss.
+                    </div>
+                  </li>
+                  <li>
+                    <div>
+                      <b>Send to the assigned address</b>
+                      From your external wallet or exchange, transfer the asset
+                      to the address or QR code shown.
+                    </div>
+                  </li>
+                  <li>
+                    <div>
+                      <b>Automatic on-chain credit</b>
+                      Once the transaction achieves required confirmations, your
+                      balance will reflect in your account.
+                    </div>
+                  </li>
+                </ol>
+              </section>
+
+              <section class="card">
+                <header class="card__head">
+                  <div>
+                    <h2 class="card__title">Recent Deposits</h2>
+                    <p class="card__sub">
+                      Latest verified incoming transactions
+                    </p>
+                  </div>
+                </header>
+                <div
+                  class="empty-state empty-state--compact"
+                  style="padding: var(--space-5) var(--space-4)"
+                >
+                  <div
+                    class="empty-state__icon"
+                    style="
+                      width: 40px;
+                      height: 40px;
+                      margin-bottom: var(--space-3);
+                    "
+                    aria-hidden="true"
+                  >
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    >
+                      <path
+                        d="M10 3v10m-4-4 4 4 4-4"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path d="M3.5 16.5h13" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <p
+                    style="
+                      font-size: var(--text-xs);
+                      color: var(--color-muted);
+                      margin: 0;
+                    "
+                  >
+                    No deposits recorded yet. Completed transactions will appear
+                    here.
+                  </p>
+                </div>
+                <footer class="card__foot">
+                  <a class="link" href="dashboard.html"
+                    >View full account ledger</a
+                  >
+                </footer>
+              </section>
+            </aside>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js" defer></script>
+    <script src="js/walletModal.js" defer></script>
+    <script src="js/dashboardNav.js" defer></script>
+    <script src="js/dash-enhance.js" defer></script>
+    <script src="js/ticker.js" defer></script>
+    <script src="js/transaction.js" defer></script>
+  </body>
+</html>

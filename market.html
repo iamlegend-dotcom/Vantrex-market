@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Overview — Vantrex Market</title>
+<meta name="description" content="Indicative pricing and 24-hour movement across the assets Vantrex Market supports. Indicative pricing and 24-hour movement.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/modern.css">
+</head>
+<body>
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     HEADER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+
+    <a class="logo" href="index.html" aria-label="Vantrex Market — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9"
+                fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+          <path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor"
+                stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="22.5" r="1.9" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo__text">Vantrex<em>Market</em></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="plans.html">Plans</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="market.html" aria-current="page">Market</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button type="button" class="btn btn--ghost btn--block" data-wallet-open>Connect Wallet</button>
+        <a class="btn btn--primary btn--block" href="auth.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="btn btn--ghost" data-wallet-open>Connect Wallet</button>
+      <a class="btn btn--primary" href="auth.html">Sign Up</a>
+    </div>
+
+    <button type="button" class="nav-toggle" id="navToggle"
+            aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HERO
+       ========================================================== -->
+  <section class="page-hero page-hero--market">
+    <div class="container page-hero__inner">
+      <h1>Market overview</h1>
+      <p class="lead">
+        Indicative pricing and 24-hour movement across the assets we support. Prices refresh every few seconds so you can follow the market while you plan your entry.
+      </p>
+      <p class="page-hero__meta">
+        Prices are indicative and may differ from live exchange rates. The final rate is confirmed when you fund your account. This page is not investment advice.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       STAT BAND
+       ========================================================== -->
+  <section class="container" aria-label="Market summary">
+    <div class="market-stats">
+      <div class="market-stat">
+        <span class="market-stat__label">Tracked market cap</span>
+        <span class="market-stat__value" data-stat-cap>—</span>
+        <span class="market-stat__meta">Sum of the 10 assets below</span>
+      </div>
+      <div class="market-stat">
+        <span class="market-stat__label">24h volume</span>
+        <span class="market-stat__value" data-stat-vol>—</span>
+        <span class="market-stat__meta">Aggregate across tracked assets</span>
+      </div>
+      <div class="market-stat">
+        <span class="market-stat__label">Assets tracked</span>
+        <span class="market-stat__value">10</span>
+        <span class="market-stat__meta">Supported on Vantrex</span>
+      </div>
+      <div class="market-stat">
+        <span class="market-stat__label">Feed</span>
+        <span class="market-stat__value u-teal">Indicative</span>
+        <span class="market-stat__meta">Updates every few seconds</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       TABLE + TOOLBAR
+       ========================================================== -->
+  <section class="section section--tight" style="padding-top: 0;">
+    <div class="container">
+
+      <div class="market-toolbar">
+        <label class="search-field">
+          <span class="sr-only">Filter assets by name or symbol</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="m10.5 10.5 3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input type="search" placeholder="Filter by name or symbol…" data-market-search autocomplete="off">
+        </label>
+        <p class="market-count" data-market-count aria-live="polite">10 assets</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="market-table" data-market-table>
+          <caption class="sr-only">
+            Indicative prices for tracked assets. Select a row to view its chart.
+            Use the column headers to sort.
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col" data-sort-key="name">
+                <button type="button" data-sort>
+                  Asset
+                  <svg class="sort-icon" viewBox="0 0 10 6" aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </th>
+              <th scope="col" class="num" data-sort-key="price">
+                <button type="button" data-sort>
+                  Price
+                  <svg class="sort-icon" viewBox="0 0 10 6" aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </th>
+              <th scope="col" class="num" data-sort-key="change">
+                <button type="button" data-sort>
+                  24h
+                  <svg class="sort-icon" viewBox="0 0 10 6" aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </th>
+              <th scope="col" class="num" data-sort-key="volume">
+                <button type="button" data-sort>
+                  24h Volume
+                  <svg class="sort-icon" viewBox="0 0 10 6" aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </th>
+              <th scope="col" class="num" data-sort-key="cap">
+                <button type="button" data-sort>
+                  Market Cap
+                  <svg class="sort-icon" viewBox="0 0 10 6" aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </th>
+            </tr>
+          </thead>
+
+          <!-- Rows are built by js/market.js from the ASSETS array.
+               To wire in a real feed later, replace that array with a
+               fetch to your backend and re-run renderTable(). -->
+          <tbody data-market-body></tbody>
+        </table>
+      </div>
+
+      <p class="market-empty" data-market-empty hidden>
+        No assets match that filter.
+      </p>
+
+      <p class="section__note">Prices, volumes and market caps are indicative and may differ from live exchange rates. Digital assets are volatile, so only invest what you can afford to lose.</p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CHART + DETAIL
+       ========================================================== -->
+  <section class="container">
+
+    <div class="asset-detail" aria-live="polite">
+
+      <div class="chart-panel">
+        <div class="chart-panel__head">
+          <div>
+            <p class="chart-panel__title" data-chart-title>Bitcoin</p>
+            <p class="chart-panel__sub" data-chart-sub>BTC · indicative price trend</p>
+          </div>
+          <div class="chart-panel__price">
+            <strong data-chart-price>—</strong>
+            <span class="chart-panel__change" data-chart-change>—</span>
+          </div>
+        </div>
+
+        <div class="chart-panel__controls">
+          <div class="range-toggle" role="group" aria-label="Chart range">
+            <button type="button" data-range="7">7D</button>
+            <button type="button" data-range="30" aria-pressed="true">30D</button>
+            <button type="button" data-range="90">90D</button>
+          </div>
+          <p class="chart-panel__sub" style="margin:0">Indicative trend</p>
+        </div>
+
+        <div class="chart-canvas-wrap">
+          <canvas id="marketChart" aria-label="Indicative price trend for the selected asset"></canvas>
+        </div>
+      </div>
+
+      <aside class="detail-card" data-asset-detail>
+        <!-- Filled by js/market.js -->
+      </aside>
+
+    </div>
+
+  </section>
+
+  <!-- ==========================================================
+       HOW TO READ THIS PAGE
+       ========================================================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="note-band">
+        <h3>How to read this page</h3>
+<p>Use the market overview to judge timing and size before you commit. It is a guide, not a guarantee.</p>
+<ul>
+<li>Prices are indicative and refresh every few seconds. The rate applied to your deposit is confirmed when you fund.</li>
+<li>24-hour change shows how far an asset has moved recently, not where it is heading.</li>
+<li>Volume and market cap help you judge liquidity and size.</li>
+<li>Digital assets are volatile. Only invest what you can afford to lose.</li>
+</ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FINAL CTA
+       ========================================================== -->
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <div>
+        <h2 class="cta-band__title">Ready to act on what you see?</h2>
+        <p class="cta-band__text">
+          Open an account from $250 and hold any of the supported assets above. No lock-in,
+          no management fee, withdrawal access from day one.
+        </p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary btn--lg" href="auth.html">Create your account</a>
+        <a class="btn btn--ghostOnDark btn--lg" href="plans.html">Compare plans</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<footer class="vf" role="contentinfo">
+    <div class="container">
+      <div class="vf__grid">
+        <div class="vf__brand"><a class="vf__logo" href="index.html">Vantrex Market</a><p>A crypto investment platform built on clear pricing, transparent reporting and your control over when you invest and withdraw.</p></div>
+        <nav aria-label="Platform"><h4>Platform</h4><ul><li><a href="plans.html">Investment Plans</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="market.html">Market Overview</a></li><li><a href="auth.html">Sign Up / Log In</a></li></ul></nav>
+        <nav aria-label="Company"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <nav aria-label="Legal"><h4>Legal</h4><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="risk-disclosure.html">Risk Disclosure</a></li><li><a href="aml-policy.html">AML Policy</a></li></ul></nav>
+        <div><h4>Support</h4><ul><li><a href="mailto:support@vantrexmarket.com">support@vantrexmarket.com</a></li><li>Weekdays, replies within one business day</li><li><a href="contact.html">Contact form</a></li></ul></div>
+      </div>
+      <p class="vf__risk"><b>Risk warning.</b> Cryptocurrency investments carry a high level of risk. The value of digital assets can fall as well as rise, no plan guarantees a return, and you may lose some or all of your capital. Past performance is not a reliable indicator of future results. Only invest money you can afford to lose.</p>
+      <div class="vf__bottom"><span>&copy; 2026 Vantrex Market. All rights reserved.</span><span>Digital assets are not covered by bank deposit protection.</span></div>
+    </div>
+    <div class="vf__mark" aria-hidden="true" data-reveal>
+      <svg width="0" height="0" style="position:absolute" focusable="false"><defs><linearGradient id="vfMarkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FE9D0" stop-opacity=".5"/><stop offset="1" stop-color="#5B84FF" stop-opacity=".22"/></linearGradient></defs></svg>
+      <div class="container">
+        <svg class="d" viewBox="0 0 1000 196" focusable="false"><text x="0" y="188" font-family="Sora, Inter, system-ui, sans-serif" font-weight="800" font-size="244" fill="url(#vfMarkFill)" stroke="#5EE6C0" stroke-width="1.2" lengthAdjust="spacing" textLength="1000">Vantrex</text></svg>
+      </div>
+    </div>
+  </footer>
+
+<!-- ============================================================
+     SCRIPTS
+     Chart.js is the one CDN dependency the PRD allows. If it
+     fails to load, market.js detects the absence and falls back
+     to a static message — the table keeps working either way.
+     ============================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/ticker.js" defer></script>
+<script src="js/walletModal.js?v=2" defer></script>
+<script src="js/market.js?v=2" defer></script>
+
+</body>
+</html>

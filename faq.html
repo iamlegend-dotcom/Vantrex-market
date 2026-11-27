@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Vantrex Market</title>
+<meta name="description" content="Answers to common questions about Vantrex Market: account security, fees, withdrawals, minimums, verification, and how the platform is regulated.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/modern.css">
+</head>
+<body>
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+
+    <a class="logo" href="index.html" aria-label="Vantrex Market — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9"
+                fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+          <path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor"
+                stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="22.5" r="1.9" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo__text">Vantrex<em>Market</em></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="plans.html">Plans</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="market.html">Market</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html" aria-current="page">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button type="button" class="btn btn--ghost btn--block" data-wallet-open>Connect Wallet</button>
+        <a class="btn btn--primary btn--block" href="auth.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="btn btn--ghost" data-wallet-open>Connect Wallet</button>
+      <a class="btn btn--primary" href="auth.html">Sign Up</a>
+    </div>
+
+    <button type="button" class="nav-toggle" id="navToggle"
+            aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero page-hero--faq">
+    <div class="container page-hero__inner">
+      <h1>Frequently asked questions</h1>
+      <p class="lead">
+        Ten questions we get most often, grouped roughly by topic — security, fees,
+        withdrawals, and getting started. If yours isn't here, the contact page is one
+        click away.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FAQ LAYOUT — accordion + sidebar
+       ========================================================== -->
+  <section class="section" style="padding-top: var(--space-7);">
+    <div class="container">
+      <div class="faq-layout">
+
+        <div>
+          <div class="accordion" data-accordion>
+
+            <details class="accordion__item">
+              <summary>How is my account secured?</summary>
+              <div class="accordion__body">
+                <p>
+                  Two-factor authentication is enforced on every account before your first
+                  deposit can be made — there's no option to skip it. All traffic is served
+                  over HTTPS with modern TLS. Withdrawal addresses are locked for 24 hours
+                  after being added, giving you time to notice and cancel any change you
+                  didn't authorise.
+                </p>
+                <p>
+                  Client assets are held in segregated accounts, with the majority kept offline in cold storage. The About page explains how we approach account and asset security.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>What fees does Vantrex Market charge?</summary>
+              <div class="accordion__body">
+                <p>
+                  Zero management fee and zero performance fee on every tier. We don't take
+                  a percentage of your balance each year, and we don't take a cut of gains.
+                </p>
+                <p>
+                  The only charge we pass through is the blockchain network fee on
+                  withdrawals, which we charge at cost with no markup. That fee varies with
+                  network congestion and is shown to you before you confirm any withdrawal.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>What's the minimum I can start with?</summary>
+              <div class="accordion__body">
+                <p>
+                  $250 on the Starter tier, or the equivalent in any supported asset at the
+                  time of deposit. There is no minimum account age or holding period — you
+                  can withdraw in full the day after you deposit.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>How long do withdrawals take?</summary>
+              <div class="accordion__body">
+                <p>
+                  We process withdrawal requests within one business day. Once processed,
+                  the funds arrive when the blockchain confirms the transaction — typically
+                  between one and three days depending on the asset and current network
+                  congestion.
+                </p>
+                <p>
+                  The estimate shown in your dashboard at the time of request is the
+                  authoritative figure. Network conditions can extend the window.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Do I have to verify my identity?</summary>
+              <div class="accordion__body">
+                <p>
+                  Yes, for anything beyond a small initial deposit. You can create an account
+                  and explore the dashboard immediately, but a deposit above the verification
+                  threshold requires a completed KYC check — a government ID and a proof of
+                  address.
+                </p>
+                <p>
+                  Verification is typically reviewed within one business day. The status
+                  updates in your dashboard as it moves from pending to verified.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Which assets can I hold?</summary>
+              <div class="accordion__body">
+                <p>
+                  Starter accounts hold Bitcoin and Ethereum. Growth accounts add Solana and
+                  Cardano. Elite accounts have access to the full supported asset list,
+                  which is shown in your dashboard and expands over time.
+                </p>
+                <p>
+                  We deliberately keep the list short. Every asset we add is one we can
+                  support properly, with reliable custody and reporting.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Can I change plans or withdraw my money at any time?</summary>
+              <div class="accordion__body">
+                <p>
+                  Yes, both. You can move up or down a tier at any time from your dashboard,
+                  with no switching fee. You can also request a full withdrawal at any time
+                  from any tier.
+                </p>
+                <p>
+                  The amount you receive reflects the market value of your holdings at the
+                  time of sale, which may be higher or lower than what you originally
+                  deposited.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Is Vantrex Market regulated?</summary>
+<div class="accordion__body">
+<p>
+Rules for digital-asset platforms differ from country to country. Before you fund an account, read the Terms of Service and the Risk Disclosure to see how Vantrex Market applies in your jurisdiction.
+</p>
+<p>
+Digital assets are volatile, and the protection schemes that cover bank deposits do not generally apply to them. Only invest money you can afford to lose.
+</p>
+</div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>What happens if I lose access to my account?</summary>
+              <div class="accordion__body">
+                <p>
+                  Use the "Forgot password" link on the login page to reset it via your
+                  registered email address. If you've also lost access to that email, or if
+                  you suspect unauthorised activity on the account, contact support directly
+                  and we'll walk you through account recovery.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Do you offer advice on which assets to buy?</summary>
+              <div class="accordion__body">
+                <p>
+                  No. We provide a platform for holding crypto assets, not investment advice.
+                  Nothing on this site — including the Market Overview page — should be read
+                  as a recommendation to buy, sell, or hold any particular asset.
+                </p>
+                <p>
+                  If you're unsure whether crypto fits your circumstances, please speak to
+                  an independent financial adviser before funding an account.
+                </p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- ---------------------- SIDEBAR ---------------------- -->
+        <aside class="faq-side">
+          <h3>Still have a question?</h3>
+          <p>
+            Send it through and we'll respond within one business day. Real support is
+            handled by real people — no bots, no ticket queues.
+          </p>
+          <a class="btn btn--primary btn--block" href="contact.html">Contact support</a>
+
+          <div class="faq-side__list">
+            <a href="how-it-works.html">How the four-step process works</a>
+            <a href="plans.html">Compare the three plan tiers</a>
+            <a href="about.html">Security &amp; compliance at Vantrex</a>
+            <a href="market.html">Market overview</a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FINAL CTA
+       ========================================================== -->
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <div>
+        <h2 class="cta-band__title">Didn't find your answer?</h2>
+        <p class="cta-band__text">
+          Ask us directly. Most replies go out the same business day, and no question is
+          too basic.
+        </p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary btn--lg" href="contact.html">Contact us</a>
+        <a class="btn btn--ghostOnDark btn--lg" href="auth.html">Create an account</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="vf" role="contentinfo">
+    <div class="container">
+      <div class="vf__grid">
+        <div class="vf__brand"><a class="vf__logo" href="index.html">Vantrex Market</a><p>A crypto investment platform built on clear pricing, transparent reporting and your control over when you invest and withdraw.</p></div>
+        <nav aria-label="Platform"><h4>Platform</h4><ul><li><a href="plans.html">Investment Plans</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="market.html">Market Overview</a></li><li><a href="auth.html">Sign Up / Log In</a></li></ul></nav>
+        <nav aria-label="Company"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <nav aria-label="Legal"><h4>Legal</h4><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="risk-disclosure.html">Risk Disclosure</a></li><li><a href="aml-policy.html">AML Policy</a></li></ul></nav>
+        <div><h4>Support</h4><ul><li><a href="mailto:support@vantrexmarket.com">support@vantrexmarket.com</a></li><li>Weekdays, replies within one business day</li><li><a href="contact.html">Contact form</a></li></ul></div>
+      </div>
+      <p class="vf__risk"><b>Risk warning.</b> Cryptocurrency investments carry a high level of risk. The value of digital assets can fall as well as rise, no plan guarantees a return, and you may lose some or all of your capital. Past performance is not a reliable indicator of future results. Only invest money you can afford to lose.</p>
+      <div class="vf__bottom"><span>&copy; 2026 Vantrex Market. All rights reserved.</span><span>Digital assets are not covered by bank deposit protection.</span></div>
+    </div>
+    <div class="vf__mark" aria-hidden="true" data-reveal>
+      <svg width="0" height="0" style="position:absolute" focusable="false"><defs><linearGradient id="vfMarkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FE9D0" stop-opacity=".5"/><stop offset="1" stop-color="#5B84FF" stop-opacity=".22"/></linearGradient></defs></svg>
+      <div class="container">
+        <svg class="d" viewBox="0 0 1000 196" focusable="false"><text x="0" y="188" font-family="Sora, Inter, system-ui, sans-serif" font-weight="800" font-size="244" fill="url(#vfMarkFill)" stroke="#5EE6C0" stroke-width="1.2" lengthAdjust="spacing" textLength="1000">Vantrex</text></svg>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/ticker.js" defer></script>
+<script src="js/walletModal.js" defer></script>
+<script src="js/faq.js" defer></script>
+
+<script src="js/support-widget.js" defer></script>
+</body>
+</html>

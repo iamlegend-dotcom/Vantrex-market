@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vantrex Market — Crypto investing built on transparency</title>
+    <meta
+      name="description"
+      content="Vantrex Market is a crypto investment platform built on clear pricing, transparent reporting, and long-term portfolio growth. Start from $250."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/modern.css" />
+    <link rel="stylesheet" href="css/preloader.css" />
+    <script>
+      (function () {
+        try {
+          var q = /[?&]preloader=1/.test(location.search),
+            r =
+              window.matchMedia &&
+              matchMedia("(prefers-reduced-motion: reduce)").matches,
+            s = navigator.connection && navigator.connection.saveData;
+          if (q || (!sessionStorage.getItem("vxIntro") && !r && !s)) {
+            document.documentElement.classList.add("vx-intro");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="vxi" id="vxi" role="region" aria-label="Vantrex Market intro">
+      <div class="vxi__stage"></div>
+      <div class="vxi__bar" aria-hidden="true"><i></i></div>
+      <button class="vxi__skip" type="button">
+        Skip intro
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </button>
+    </div>
+    <script src="js/preloader.js"></script>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============================================================
+     HEADER  (shared across all Phase 1 pages — keep in sync)
+     ============================================================ -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Vantrex Market — home">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="32" height="32">
+              <rect
+                x="1.25"
+                y="1.25"
+                width="29.5"
+                height="29.5"
+                rx="9"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                opacity=".35"
+              />
+              <path
+                d="M9.5 11.5 16 22.5l6.5-11"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="16" cy="22.5" r="1.9" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="logo__text">Vantrex<em>Market</em></span>
+        </a>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary">
+          <ul class="nav__list">
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="market.html">Market</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+
+          <!-- Mobile-only actions (duplicated from header__actions for the slide-down panel) -->
+          <div class="nav__actions">
+            <button
+              type="button"
+              class="btn btn--ghost btn--block"
+              data-wallet-open
+            >
+              Connect Wallet
+            </button>
+            <a class="btn btn--primary btn--block" href="auth.html">Sign Up</a>
+          </div>
+        </nav>
+
+        <div class="header__actions">
+          <button type="button" class="btn btn--ghost" data-wallet-open>
+            Connect Wallet
+          </button>
+          <a class="btn btn--primary" href="auth.html">Sign Up</a>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ==========================================================
+       HERO — asymmetric split: copy left, mocked market panel right
+       ========================================================== -->
+      <section class="hero">
+        <svg
+          class="hero__chart"
+          viewBox="0 0 1200 320"
+          preserveAspectRatio="xMidYMax slice"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="hc" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#5B84FF" />
+              <stop offset="1" stop-color="#5EE6C0" />
+            </linearGradient>
+            <linearGradient id="hf" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5B84FF" stop-opacity=".3" />
+              <stop offset="1" stop-color="#5B84FF" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path
+            class="hero__area"
+            fill="url(#hf)"
+            d="M0 280C120 270 180 230 280 240S440 170 540 190 720 110 820 130 1020 50 1200 30V320H0Z"
+          />
+          <path
+            class="hero__line"
+            pathLength="1"
+            fill="none"
+            stroke="url(#hc)"
+            stroke-width="3"
+            stroke-linecap="round"
+            d="M0 280C120 270 180 230 280 240S440 170 540 190 720 110 820 130 1020 50 1200 30"
+          />
+        </svg>
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__title">
+              Crypto investing for people who
+              <span class="u-teal">read the fine print</span>.
+            </h1>
+            <p class="hero__sub">
+              Vantrex Market gives you clear pricing, plain-language reporting,
+              and a portfolio view that never hides the downside. Choose a plan,
+              fund your account, and track every position from one dashboard.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary btn--lg" href="auth.html"
+                >Start Investing</a
+              >
+              <a class="btn btn--ghost btn--lg" href="how-it-works.html"
+                >See How It Works</a
+              >
+            </div>
+
+            <ul class="hero__points">
+              <li>Segregated cold-storage custody</li>
+              <li>Two-factor authentication on every account</li>
+              <li>No performance or management fees</li>
+            </ul>
+          </div>
+
+          <div class="hero__panel">
+            <!-- Mocked live-market ticker — see js/ticker.js. Data is illustrative, not a live API. -->
+            <div class="panel" data-ticker>
+              <div class="panel__head">
+                <div>
+                  <h2 class="panel__title">Market snapshot</h2>
+                  <p class="panel__meta">
+                    Indicative prices · refreshed every few seconds
+                  </p>
+                </div>
+                <span class="pill">Indicative prices</span>
+              </div>
+
+              <ul class="ticker">
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="67412.50"
+                  data-change="1.84"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">BTC</b
+                    ><span class="ticker__name">Bitcoin</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="3512.80"
+                  data-change="0.62"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">ETH</b
+                    ><span class="ticker__name">Ethereum</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="164.22"
+                  data-change="-0.94"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">SOL</b
+                    ><span class="ticker__name">Solana</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="0.6124"
+                  data-change="2.31"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">ADA</b
+                    ><span class="ticker__name">Cardano</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+              </ul>
+
+              <div class="panel__foot">
+                <span class="panel__footLabel">Portfolio index (30d)</span>
+                <span class="panel__footValue u-teal">+4.6%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       TRUST BAR — badges + stats
+       ========================================================== -->
+      <section class="trustbar" aria-label="Security and platform credentials">
+        <div class="container">
+          <ul class="badges">
+            <li class="badge">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path
+                  d="M10 2 3.5 4.6v5.1c0 3.9 2.7 7.1 6.5 8.3 3.8-1.2 6.5-4.4 6.5-8.3V4.6L10 2Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="m7.2 10.1 2 2 3.6-3.9"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              256-bit encryption
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect
+                  x="3"
+                  y="8.5"
+                  width="14"
+                  height="9"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M6.5 8.5V6.2a3.5 3.5 0 0 1 7 0v2.3"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              Cold-storage custody
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle
+                  cx="10"
+                  cy="10"
+                  r="7.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M10 5.8v4.5l3 1.8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              24/7 account support
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path
+                  d="M4 16V9m4 7V4m4 12v-5m4 5V7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+              Transparent portfolio reporting
+            </li>
+          </ul>
+
+          <div class="stats">
+            <div class="stat" data-reveal style="--i: 0">
+              <span class="stat__value" data-counter="250" data-prefix="$"
+                >$0</span
+              ><span class="stat__label">Minimum to open a position</span>
+            </div>
+            <div class="stat" data-reveal style="--i: 1">
+              <span class="stat__value" data-counter="0" data-suffix="%"
+                >0%</span
+              ><span class="stat__label">Management and performance fees</span>
+            </div>
+            <div class="stat" data-reveal style="--i: 2">
+              <span class="stat__value" data-counter="3">0</span
+              ><span class="stat__label">Plans matched to your horizon</span>
+            </div>
+            <div class="stat" data-reveal style="--i: 3">
+              <span class="stat__value">24/7</span
+              ><span class="stat__label">Account support, every day</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       HOW IT WORKS PREVIEW — real sequence, so numbers are earned
+       ========================================================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Four steps from sign-up to first position</h2>
+            <p class="lead">
+              No paperwork marathon, no hidden onboarding call. You can be
+              funded and invested in under fifteen minutes.
+            </p>
+          </div>
+
+          <ol class="steps">
+            <li class="step" data-reveal>
+              <span class="step__num">01</span>
+              <h3 class="step__title">Create your account</h3>
+              <p class="step__text">
+                Register with your email, confirm it, and set up two-factor
+                authentication.
+              </p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num">02</span>
+              <h3 class="step__title">Fund your wallet</h3>
+              <p class="step__text">
+                Deposit BTC, ETH, or a supported stablecoin to your assigned
+                address.
+              </p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num">03</span>
+              <h3 class="step__title">Choose a plan</h3>
+              <p class="step__text">
+                Pick the tier that matches your horizon and risk appetite.
+                Change it any time.
+              </p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num">04</span>
+              <h3 class="step__title">Track your growth</h3>
+              <p class="step__text">
+                Follow positions, deposits, and withdrawals from a single
+                dashboard.
+              </p>
+            </li>
+          </ol>
+
+          <p class="section__footLink">
+            <a class="link" href="how-it-works.html"
+              >Read the full walkthrough</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       PLANS PREVIEW
+       ========================================================== -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Three plans, one fee structure</h2>
+            <p class="lead">
+              Every tier carries the same zero management fee. What changes is
+              the entry amount and the level of reporting and support you get.
+            </p>
+          </div>
+
+          <div class="plan-grid">
+            <article class="plan" data-reveal>
+              <h3 class="plan__name">Starter</h3>
+              <p class="plan__amount">
+                <span class="plan__from">from</span> $250
+              </p>
+              <p class="plan__desc">
+                For first-time investors testing the water with a small
+                allocation.
+              </p>
+              <ul class="plan__list">
+                <li>Access to BTC and ETH portfolios</li>
+                <li>Monthly performance statement</li>
+                <li>Standard email support</li>
+                <li>Withdraw any time</li>
+              </ul>
+              <a class="btn btn--outline btn--block" href="plans.html"
+                >Compare plans</a
+              >
+            </article>
+
+            <article class="plan plan--featured" data-reveal style="--i: 1">
+              <span class="plan__flag">Most chosen</span>
+              <h3 class="plan__name">Growth</h3>
+              <p class="plan__amount">
+                <span class="plan__from">from</span> $2,500
+              </p>
+              <p class="plan__desc">
+                For investors building a position over a 12–24 month horizon.
+              </p>
+              <ul class="plan__list">
+                <li>Everything in Starter</li>
+                <li>Expanded asset selection</li>
+                <li>Weekly reporting and rebalancing alerts</li>
+                <li>Priority support queue</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="plans.html"
+                >Compare plans</a
+              >
+            </article>
+
+            <article class="plan" data-reveal>
+              <h3 class="plan__name">Elite</h3>
+              <p class="plan__amount">
+                <span class="plan__from">from</span> $25,000
+              </p>
+              <p class="plan__desc">
+                For larger allocations that need dedicated reporting and a named
+                contact.
+              </p>
+              <ul class="plan__list">
+                <li>Everything in Growth</li>
+                <li>Dedicated account manager</li>
+                <li>Custom reporting and API export</li>
+                <li>Quarterly strategy review</li>
+              </ul>
+              <a class="btn btn--outline btn--block" href="plans.html"
+                >Compare plans</a
+              >
+            </article>
+          </div>
+
+          <p class="section__note section__note--center">
+            Every plan carries market risk. Returns are never guaranteed, and
+            you can withdraw at any time. Read the Risk Disclosure before you
+            invest.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section__head">
+            <h2>Assets you can hold</h2>
+            <p class="lead">
+              Build a position across major digital assets, and keep a
+              stablecoin alongside when you want a steadier part of your
+              portfolio.
+            </p>
+          </div>
+          <ul class="coins">
+            <li class="coin" data-reveal style="--i: 0">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="24" fill="#F7931A" />
+                <path
+                  fill="#FFF"
+                  d="M34.55 20.84c.46-3.08-1.89-4.74-5.1-5.84l1.04-4.18-2.55-.63-1.02 4.07a69 69 0 0 0-2.04-.48l1.02-4.09-2.54-.63-1.05 4.17c-.55-.13-1.1-.25-1.63-.38l0-.01-3.5-.88-.68 2.72s1.89.43 1.85.46c1.03.26 1.21.94 1.18 1.48l-1.18 4.75c.07.02.16.04.26.09l-.27-.07-1.66 6.67c-.13.31-.44.78-1.16.6.03.04-1.85-.46-1.85-.46l-1.26 2.91 3.31.83c.62.15 1.22.31 1.81.46l-1.06 4.24 2.54.63 1.05-4.18c.69.19 1.37.36 2.03.53l-1.04 4.16 2.55.63 1.06-4.22c4.34.82 7.6.49 8.97-3.43 1.1-3.16-.06-4.98-2.34-6.17 1.66-.38 2.92-1.47 3.25-3.74zM28.7 29c-.79 3.16-6.12 1.45-7.84 1.02l1.4-5.6c1.73.43 7.26 1.29 6.44 4.58zm.79-8.2c-.72 2.88-5.15 1.42-6.59 1.06l1.27-5.08c1.44.36 6.07 1.03 5.32 4.02z"
+                />
+              </svg>
+              <b>Bitcoin</b><span>BTC</span>
+            </li>
+            <li class="coin" data-reveal style="--i: 1">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="24" fill="#627EEA" />
+                <g fill="#FFF" fill-rule="nonzero">
+                  <path fill-opacity=".6" d="M24 6v13.3l11.24 5.03z" />
+                  <path d="M24 6L12.75 24.33l11.25-5.03z" />
+                  <path fill-opacity=".6" d="M24 32.95v9.04l11.25-15.53z" />
+                  <path d="M24 41.99v-9.04L12.75 26.42z" />
+                  <path fill-opacity=".2" d="M24 30.86l11.24-6.53L24 19.3z" />
+                  <path fill-opacity=".6" d="M12.75 24.33l11.25 6.53V19.3z" />
+                </g>
+              </svg>
+              <b>Ethereum</b><span>ETH</span>
+            </li>
+            <li class="coin" data-reveal style="--i: 2">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <defs>
+                  <linearGradient
+                    id="solHomeGrad"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#00FFA3" />
+                    <stop offset="100%" stop-color="#DC1FFF" />
+                  </linearGradient>
+                </defs>
+                <circle cx="24" cy="24" r="24" fill="#13131A" />
+                <path
+                  fill="url(#solHomeGrad)"
+                  d="M13.05 28.05a1.2 1.2 0 0 1 .86-.36h20.85a.6.6 0 0 1 .43 1.02l-3.6 3.6a1.2 1.2 0 0 1-.86.36H9.9a.6.6 0 0 1-.43-1.02l3.58-3.6zm0-12.3a1.2 1.2 0 0 1 .86-.36h20.85a.6.6 0 0 1 .43 1.02l-3.6 3.6a1.2 1.2 0 0 1-.86.36H9.9a.6.6 0 0 1-.43-1.02l3.58-3.6zm21.9 6.15a1.2 1.2 0 0 1-.86.36H13.24a.6.6 0 0 1-.43-1.02l3.6-3.6a1.2 1.2 0 0 1 .86-.36h20.85a.6.6 0 0 1 .43 1.02l-3.6 3.6z"
+                />
+              </svg>
+              <b>Solana</b><span>SOL</span>
+            </li>
+            <li class="coin" data-reveal style="--i: 0">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="24" fill="#0033AD" />
+                <circle cx="24" cy="24" r="3.75" fill="#FFF" />
+                <circle cx="24" cy="14.25" r="1.95" fill="#FFF" />
+                <circle cx="24" cy="33.75" r="1.95" fill="#FFF" />
+                <circle cx="14.25" cy="24" r="1.95" fill="#FFF" />
+                <circle cx="33.75" cy="24" r="1.95" fill="#FFF" />
+                <circle cx="17.1" cy="17.1" r="1.95" fill="#FFF" />
+                <circle cx="30.9" cy="17.1" r="1.95" fill="#FFF" />
+                <circle cx="17.1" cy="30.9" r="1.95" fill="#FFF" />
+                <circle cx="30.9" cy="30.9" r="1.95" fill="#FFF" />
+                <circle cx="24" cy="9.3" r="1.35" fill="#FFF" />
+                <circle cx="24" cy="38.7" r="1.35" fill="#FFF" />
+                <circle cx="9.3" cy="24" r="1.35" fill="#FFF" />
+                <circle cx="38.7" cy="24" r="1.35" fill="#FFF" />
+                <circle cx="13.65" cy="13.65" r="1.35" fill="#FFF" />
+                <circle cx="34.35" cy="13.65" r="1.35" fill="#FFF" />
+                <circle cx="13.65" cy="34.35" r="1.35" fill="#FFF" />
+                <circle cx="34.35" cy="34.35" r="1.35" fill="#FFF" />
+              </svg>
+              <b>Cardano</b><span>ADA</span>
+            </li>
+            <li class="coin" data-reveal style="--i: 1">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="24" fill="#2775CA" />
+                <path
+                  fill="#FFF"
+                  d="M24 9a15 15 0 1 0 0 30 15 15 0 0 0 0-30zm0 27.5A12.5 12.5 0 1 1 24 11.5a12.5 12.5 0 0 1 0 25z"
+                />
+                <path
+                  fill="#FFF"
+                  d="M25.88 15.75v1.92c2.48.37 3.97 1.87 4.05 3.93h-2.55c-.07-1.2-.97-1.95-2.4-1.95-1.42 0-2.25.75-2.25 1.72 0 1.05.75 1.5 2.4 1.95 2.92.83 4.65 1.8 4.65 4.43 0 2.25-1.73 3.75-3.9 4.05v1.95h-2.25v-1.95c-2.7-.37-4.28-2.02-4.35-4.12h2.62c.08 1.35 1.13 2.18 2.63 2.18 1.57 0 2.47-.83 2.47-1.88 0-1.12-.82-1.65-2.62-2.1-2.85-.75-4.43-1.88-4.43-4.28 0-2.1 1.65-3.6 3.68-3.97v-1.88h2.25z"
+                />
+              </svg>
+              <b>USD Coin</b><span>USDC</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       MARKET OVERVIEW PREVIEW — dark band
+       ========================================================== -->
+      <section class="section section--dark">
+        <div class="container market-preview">
+          <div class="market-preview__copy">
+            <h2>Watch the market before you commit</h2>
+            <p class="lead lead--dark">
+              The Market Overview page shows indicative pricing and 24-hour
+              movement across the assets we support, so you can time your entry
+              with context instead of guesswork.
+            </p>
+            <p>
+              <a class="link link--onDark" href="market.html"
+                >Open Market Overview</a
+              >
+            </p>
+          </div>
+
+          <div class="market-preview__table">
+            <div class="panel panel--flush" data-ticker>
+              <ul class="ticker ticker--compact">
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="67412.50"
+                  data-change="1.84"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">BTC</b
+                    ><span class="ticker__name">Bitcoin</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="3512.80"
+                  data-change="0.62"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">ETH</b
+                    ><span class="ticker__name">Ethereum</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="164.22"
+                  data-change="-0.94"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">SOL</b
+                    ><span class="ticker__name">Solana</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="0.6124"
+                  data-change="2.31"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">ADA</b
+                    ><span class="ticker__name">Cardano</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+                <li
+                  class="ticker__row"
+                  data-coin
+                  data-price="1.0021"
+                  data-change="0.01"
+                >
+                  <span class="ticker__id"
+                    ><b class="ticker__sym">USDC</b
+                    ><span class="ticker__name">USD Coin</span></span
+                  >
+                  <svg
+                    class="ticker__spark"
+                    viewBox="0 0 80 24"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  ></svg>
+                  <span class="ticker__price" data-price>—</span>
+                  <span class="ticker__change" data-change>—</span>
+                </li>
+              </ul>
+            </div>
+            <p class="section__note">
+              Prices are indicative and move with the market. Confirm the final
+              rate on the deposit screen.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       WHAT WE OPTIMIZE FOR — commitments (unchanged)
+       ========================================================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Built around how careful investors decide</h2>
+            <p class="lead">
+              Three commitments shape every plan, report and withdrawal on
+              Vantrex Market.
+            </p>
+          </div>
+          <ul class="pillars">
+            <li class="pillar" data-reveal>
+              <span class="pillar__icon"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 7h16M4 12h10M4 17h6" /></svg
+              ></span>
+              <h3>Pricing you can read in one line</h3>
+              <p>
+                One flat structure across every plan: no management fee, no
+                performance fee, and no surprise charges at withdrawal.
+              </p>
+            </li>
+            <li class="pillar" data-reveal style="--i: 1">
+              <span class="pillar__icon"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 19V5m0 14h16M8 15l3-4 3 2 4-6" /></svg
+              ></span>
+              <h3>Reporting that shows the downside</h3>
+              <p>
+                Positions, deposits and withdrawals sit in one dashboard, with
+                plain-language statements that show losses as clearly as gains.
+              </p>
+            </li>
+            <li class="pillar" data-reveal style="--i: 2">
+              <span class="pillar__icon"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="10" width="16" height="10" rx="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0" /></svg
+              ></span>
+              <h3>Access to your capital</h3>
+              <p>
+                Fund when you are ready and withdraw when you choose. Your plan
+                can change as your horizon and risk appetite do.
+              </p>
+            </li>
+          </ul>
+          <p class="section__footLink">
+            <a class="link" href="faq.html">Read the investor FAQ</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       SECURITY — dedicated trust section (NEW)
+       ========================================================== -->
+      <section class="section section--alt" id="security">
+        <div class="container split">
+          <div data-reveal>
+            <p class="about-eyebrow">Security</p>
+            <h2>Protection you can verify, not just trust</h2>
+            <p class="lead" style="margin-top: var(--space-4)">
+              Most platforms describe their security as "bank-grade" and stop
+              there. Here is what we actually do, in plain language, so you can
+              judge it for yourself.
+            </p>
+
+            <ul
+              class="checklist checklist--two"
+              style="margin-top: var(--space-6)"
+            >
+              <li>
+                <b>Cold-storage custody</b>
+                The bulk of client assets are held offline in multi-signature
+                wallets, isolated from both the internet and company operating
+                funds.
+              </li>
+              <li>
+                <b>Two-factor authentication, enforced</b>
+                Every account requires 2FA before a deposit can be made. There
+                is no way to opt out — not even us.
+              </li>
+              <li>
+                <b>Segregated client funds</b>
+                Your assets are held separately from Vantrex's operating
+                capital. Never commingled, never lent out.
+              </li>
+              <li>
+                <b>Withdrawal address lock</b>
+                New withdrawal addresses are locked for 24 hours after being
+                added, giving you time to detect and cancel any unauthorised
+                change.
+              </li>
+              <li>
+                <b>Encrypted transport</b>
+                All traffic is served over HTTPS with modern TLS. No exceptions,
+                no legacy ciphers, no plaintext fallbacks.
+              </li>
+              <li>
+                <b>Full audit trail</b>
+                Every deposit, allocation and withdrawal is logged and
+                exportable as CSV — so your records and ours always reconcile.
+              </li>
+            </ul>
+          </div>
+
+          <aside class="split__aside" data-reveal>
+            <h3>Security at a glance</h3>
+            <dl>
+              <dt>Asset custody</dt>
+              <dd>Cold storage <span>Offline, multi-signature</span></dd>
+
+              <dt>2FA requirement</dt>
+              <dd>100% <span>Every account, no exceptions</span></dd>
+
+              <dt>Client fund segregation</dt>
+              <dd>Yes <span>Held separately from operations</span></dd>
+
+              <dt>New address lock</dt>
+              <dd>
+                24 hours <span>Protects against unauthorised changes</span>
+              </dd>
+
+              <dt>Transport encryption</dt>
+              <dd>TLS 1.2+ <span>Modern ciphers only</span></dd>
+
+              <dt>Audit trail</dt>
+              <dd>Full <span>Every movement, exportable</span></dd>
+            </dl>
+            <p class="section__note" style="margin-top: var(--space-5)">
+              No platform can guarantee against market loss. The protections
+              above are designed to keep your assets and account safe — not to
+              promise a return.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       INVESTOR FEEDBACK
+       ========================================================== -->
+      <section class="section tm-section" id="testimonials">
+        <div class="container">
+          <div class="section__head">
+            <p class="tm-section__eyebrow">What our investors say</p>
+            <h2>Clarity should come standard.</h2>
+            <p class="lead">
+              Real feedback from investors who value transparency over hype.
+            </p>
+          </div>
+
+          <div class="tm-grid">
+            <figure class="tm__card tm-section__card" data-reveal>
+              <span class="tm-section__label">Straightforward reporting</span>
+              <blockquote>
+                What sold me was the reporting. Every position and every fee
+                laid out plainly. No asterisks, no fine print I'd need a lawyer
+                to decode.
+              </blockquote>
+              <figcaption class="tm__who">
+                <span class="tm__av" aria-hidden="true">AO</span>
+                <span>
+                  <span class="tm__name">Adaeze O.</span>
+                  <span class="tm__meta">Growth Plan &middot; Lagos, NG</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="tm__card tm-section__card"
+              data-reveal
+              style="--i: 1"
+            >
+              <span class="tm-section__label">Know what you hold</span>
+              <blockquote>
+                I've used three other platforms. Vantrex is the first one where
+                I actually understood what I was holding, what it cost me, and
+                why.
+              </blockquote>
+              <figcaption class="tm__who">
+                <span
+                  class="tm__av"
+                  aria-hidden="true"
+                  style="background: linear-gradient(135deg, #f59e0b, #ef4444)"
+                  >MK</span
+                >
+                <span>
+                  <span class="tm__name">Marcus K.</span>
+                  <span class="tm__meta">Elite Plan &middot; Accra, GH</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure
+              class="tm__card tm-section__card"
+              data-reveal
+              style="--i: 2"
+            >
+              <span class="tm-section__label">Reliable support</span>
+              <blockquote>
+                Withdrawals arrived when they said they would. Support replied
+                within the day. That's a low bar, and most platforms still miss
+                it.
+              </blockquote>
+              <figcaption class="tm__who">
+                <span
+                  class="tm__av"
+                  aria-hidden="true"
+                  style="background: linear-gradient(135deg, #8b5cf6, #3b82f6)"
+                  >PN</span
+                >
+                <span>
+                  <span class="tm__name">Priya N.</span>
+                  <span class="tm__meta">Starter Plan &middot; London, UK</span>
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       FAQ PREVIEW — 4 common objections (NEW)
+       Uses the existing .accordion component + js/faq.js
+       ========================================================== -->
+      <section class="section section--alt" id="faq-preview">
+        <div class="container">
+          <div class="section__head">
+            <h2>Common questions, answered plainly</h2>
+            <p class="lead">
+              The questions people ask most before they sign up. The full FAQ
+              covers security, fees, withdrawals and minimums in more depth.
+            </p>
+          </div>
+
+          <div class="accordion" data-accordion>
+            <details class="accordion__item">
+              <summary>What's the minimum to get started?</summary>
+              <div class="accordion__body">
+                <p>
+                  $250 opens a Starter position. There is no upper limit beyond
+                  what the plan supports, and no obligation to fund after
+                  signing up — you can open an account, look around, and decide
+                  later.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>How quickly can I withdraw?</summary>
+              <div class="accordion__body">
+                <p>
+                  You can request a withdrawal any time, from any tier. Requests
+                  are processed within one business day, and funds typically
+                  arrive once the network confirms — usually one to three days
+                  depending on the asset and current congestion.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>What fees will I actually pay?</summary>
+              <div class="accordion__body">
+                <p>
+                  Zero management fee and zero performance fee on every tier.
+                  The only cost is the network fee on withdrawals, charged at
+                  cost with no markup, and shown before you confirm.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion__item">
+              <summary>Is my balance insured?</summary>
+              <div class="accordion__body">
+                <p>
+                  No. Digital assets are not covered by bank deposit protection,
+                  and no platform can guarantee against market loss. We hold the
+                  bulk of assets in cold storage and segregate client funds —
+                  but the value of your holdings can fall as well as rise.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <p class="section__footLink">
+            <a class="link" href="faq.html">Read the full FAQ</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ==========================================================
+       FINAL CTA BAND
+       ========================================================== -->
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2 class="cta-band__title">
+              Start with $250. Change your mind any time.
+            </h2>
+            <p class="cta-band__text">
+              Open an account, fund it when you're ready, and keep full
+              withdrawal access from day one.
+            </p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="auth.html"
+              >Create your account</a
+            >
+            <a class="btn btn--ghost btn--lg" href="contact.html"
+              >Talk to someone first</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+     FOOTER  (shared across all Phase 1 pages — keep in sync)
+     ============================================================ -->
+    <footer class="vf" role="contentinfo">
+      <div class="container">
+        <div class="vf__grid">
+          <div class="vf__brand">
+            <a class="vf__logo" href="index.html">Vantrex Market</a>
+            <p>
+              A crypto investment platform built on clear pricing, transparent
+              reporting and your control over when you invest and withdraw.
+            </p>
+          </div>
+          <nav aria-label="Platform">
+            <h4>Platform</h4>
+            <ul>
+              <li><a href="plans.html">Investment Plans</a></li>
+              <li><a href="how-it-works.html">How It Works</a></li>
+              <li><a href="market.html">Market Overview</a></li>
+              <li><a href="auth.html">Sign Up / Log In</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Company">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Legal">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="terms.html">Terms of Service</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="risk-disclosure.html">Risk Disclosure</a></li>
+              <li><a href="aml-policy.html">AML Policy</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h4>Support</h4>
+            <ul>
+              <li>
+                <a href="mailto:support@vantrexmarket.com"
+                  >support@vantrexmarket.com</a
+                >
+              </li>
+              <li>Weekdays, replies within one business day</li>
+              <li><a href="contact.html">Contact form</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="vf__risk">
+          <b>Risk warning.</b> Cryptocurrency investments carry a high level of
+          risk. The value of digital assets can fall as well as rise, no plan
+          guarantees a return, and you may lose some or all of your capital.
+          Past performance is not a reliable indicator of future results. Only
+          invest money you can afford to lose.
+        </p>
+        <div class="vf__bottom">
+          <span>&copy; 2026 Vantrex Market. All rights reserved.</span
+          ><span
+            >Digital assets are not covered by bank deposit protection.</span
+          >
+        </div>
+      </div>
+      <div class="vf__mark" aria-hidden="true" data-reveal>
+        <svg width="0" height="0" style="position: absolute" focusable="false">
+          <defs>
+            <linearGradient id="vfMarkFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8FE9D0" stop-opacity=".5" />
+              <stop offset="1" stop-color="#5B84FF" stop-opacity=".22" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="container">
+          <svg class="d" viewBox="0 0 1000 196" focusable="false">
+            <text
+              x="0"
+              y="188"
+              font-family="Sora, Inter, system-ui, sans-serif"
+              font-weight="800"
+              font-size="244"
+              fill="url(#vfMarkFill)"
+              stroke="#5EE6C0"
+              stroke-width="1.2"
+              lengthAdjust="spacing"
+              textLength="1000"
+            >
+              Vantrex
+            </text>
+          </svg>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================================================
+     SCRIPTS
+     walletModal.js injects the Connect Wallet modal into <body>.
+     faq.js drives the accordion (already loaded globally via
+     the shared pattern; safe to load even if no accordion exists).
+     testimonials.js is NO LONGER loaded here — its slider section
+     has been replaced by the static grid above.
+     ============================================================ -->
+    <script src="js/main.js" defer></script>
+    <script src="js/ticker.js" defer></script>
+    <script src="js/walletModal.js?v=2" defer></script>
+    <script src="js/faq.js" defer></script>
+
+    <script src="js/market-tape.js" defer></script>
+    <script src="js/activity-toasts.js" defer></script>
+  </body>
+</html>

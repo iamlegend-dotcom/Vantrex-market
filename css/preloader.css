@@ -1,0 +1,15 @@
+/* Vantrex Market intro video. Plays once per visit (see js/preloader.js). */
+.vxi{display:none}
+html.vx-intro .vxi{display:block}
+html.vx-intro body{overflow:hidden}
+.vxi{position:fixed;inset:0;z-index:2147483000;background:#060F1C;transition:opacity .8s ease,visibility 0s .8s}
+.vxi.is-done{opacity:0;visibility:hidden;pointer-events:none}
+.vxi__stage{position:absolute;inset:0;background:url(../media/preloader-poster.jpg) center/contain no-repeat;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 62%,transparent 100%)}
+.vxi__video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s ease}
+.vxi__video.is-playing{opacity:1}
+.vxi__bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.1)}
+.vxi__bar i{display:block;height:100%;background:linear-gradient(90deg,#5B84FF,#5EE6C0);transform-origin:left;transform:scaleX(var(--pf,0))}
+.vxi__skip{position:absolute;right:max(1rem,env(safe-area-inset-right));bottom:max(1.5rem,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.6rem 1.15rem;font:500 .9rem 'Inter',system-ui,sans-serif;color:rgba(255,255,255,.88);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.26);border-radius:999px;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,border-color .2s,color .2s}
+.vxi__skip:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff}
+.vxi__skip:focus-visible{outline:2px solid #5EE6C0;outline-offset:3px}
+.vxi__skip svg{width:16px;height:16px}

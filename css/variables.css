@@ -1,0 +1,105 @@
+/* ============================================================
+   Vantrex Market — Design Tokens
+   Single source of truth. Every component reads from here.
+   ============================================================ */
+
+:root {
+
+  /* ---------- Color ---------- */
+  --color-navy-900: #070F24;   /* primary dark bg — header, footer, dark bands */
+  --color-navy-700: #11224A;   /* secondary dark panels */
+  --color-blue-500: #3B6CFF;   /* primary CTAs, links */
+  --color-blue-600: #2D58E0;   /* CTA hover */
+  --color-teal-500: #14C79B;   /* growth/positive accents, up-ticks */
+  --color-red-500:  #FF5C6C;   /* down-ticks / warnings only */
+  --color-bg:       #F3F6FC;   /* main light background */
+  --color-white:    #FFFFFF;
+  --color-text:     #10182B;   /* body copy */
+  --color-muted:    #5B6B85;   /* secondary/meta text */
+
+  /* Derived */
+  --color-border:        #E2E8F2;
+  --color-border-strong: #CBD5E6;
+  --color-navy-900-rgb:  7, 15, 36;
+  --color-navy-700-rgb:  17, 34, 74;
+  --color-white-rgb:     255, 255, 255;
+  --color-teal-rgb:      20, 199, 155;
+  --color-red-rgb:       255, 92, 108;
+  --color-blue-rgb:      59, 108, 255;
+  --color-bg-alt:        #EEF2F8;
+
+  /* ---------- Typography ---------- */
+  --font-heading: 'Sora', ui-sans-serif, system-ui, sans-serif;
+  --font-body:    'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  /* Type scale — ratio ~1.25 on a 16px base */
+  --text-xs:   0.75rem;    /* 12 */
+  --text-sm:   0.875rem;   /* 14 */
+  --text-base: 1rem;       /* 16 */
+  --text-md:   1.125rem;   /* 18 */
+  --text-lg:   1.25rem;    /* 20 */
+  --text-xl:   1.5625rem;  /* 25 */
+  --text-2xl:  1.953rem;   /* 31 */
+  --text-3xl:  2.441rem;   /* 39 */
+  --text-4xl:  3.052rem;   /* 49 */
+
+  --leading-body:    1.5;
+  --leading-heading: 1.15;
+  --tracking-tight:  -0.02em;
+
+  /* ---------- Space ---------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  3rem;
+  --space-8:  4rem;
+  --space-9:  6rem;
+  --space-10: 7.5rem;
+
+  /* ---------- Layout ---------- */
+  --container-max: 1200px;
+  --container-pad: 1.25rem;
+
+  --radius-sm:   8px;
+  --radius:      12px;
+  --radius-lg:   18px;
+  --radius-xl:   22px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadow ---------- */
+  --shadow-sm: 0 1px 2px rgba(var(--color-navy-900-rgb), 0.06);
+  --shadow:    0 4px 16px rgba(var(--color-navy-900-rgb), 0.08);
+  --shadow-lg: 0 16px 48px rgba(var(--color-navy-900-rgb), 0.14);
+
+  /* ---------- Motion ---------- */
+  --ease:  cubic-bezier(0.4, 0, 0.2, 1);
+  --speed: 200ms;
+
+  /* ---------- Header ---------- */
+  --header-h: 68px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-pad: 2rem;
+    --header-h: 76px;
+  }
+}
+
+/* ============================================================
+   Reduced motion — kill decorative animation globally
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

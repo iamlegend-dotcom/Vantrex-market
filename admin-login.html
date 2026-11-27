@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Login — Vantrex Market</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Sign in to the Vantrex Market admin panel.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/modern.css">
+
+<style>
+body.al-page{margin:0;padding-top:0!important;min-height:100vh;background:#F3F6FC}
+.al{min-height:100vh;display:grid;grid-template-columns:1fr}
+@media(min-width:960px){.al{grid-template-columns:1.05fr 1fr}}
+.al-art{display:none;position:relative;overflow:hidden;color:#fff;padding:clamp(2.5rem,5vw,4.5rem);flex-direction:column;justify-content:space-between;gap:2rem;background:linear-gradient(150deg,#0A1B44 0%,#16327F 55%,#2D58E0 100%)}
+@media(min-width:960px){.al-art{display:flex}}
+.al-art .bg{position:absolute;inset:0;width:100%;height:100%}
+.al-art>*:not(.bg){position:relative;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.al-art .logo,.al-art .logo__text{color:#fff}
+.al-art .logo__text em{color:rgba(255,255,255,.7)}
+.al-art h2{font-family:var(--font-heading);font-size:clamp(2rem,3.4vw,3rem);line-height:1.08;letter-spacing:-.035em;margin:0 0 1rem;color:#fff;max-width:14ch}
+.al-art p{color:rgba(255,255,255,.76);max-width:42ch;line-height:1.65;margin:0}
+.al-points{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:.9rem}
+.al-points li{display:flex;align-items:center;gap:.75rem;color:rgba(255,255,255,.9)}
+.al-points svg{flex:none;width:20px;height:20px;color:#5EE6C0}
+.al-small{font-size:.85rem;color:rgba(255,255,255,.6)!important}
+.fl{animation:bob 8s ease-in-out infinite}.fl.b{animation-duration:10s;animation-delay:-3s}.fl.c{animation-duration:12s;animation-delay:-6s}
+@keyframes bob{50%{transform:translateY(-14px)}}
+.al-line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s .6s cubic-bezier(.4,0,.2,1) forwards}
+.al-form{position:relative;display:grid;place-items:center;padding:2rem 1.25rem;overflow:hidden;background:linear-gradient(160deg,#F9FBFF 0%,#E6EDFC 100%)}
+.al-form .bg2{position:absolute;right:-70px;bottom:-70px;width:440px;opacity:.55;pointer-events:none}
+.al-card{position:relative;width:100%;max-width:470px;background:#fff;border:1px solid rgba(10,27,68,.06);border-radius:22px;padding:clamp(1.75rem,4vw,3rem);box-shadow:0 40px 80px -40px rgba(10,27,68,.45);animation:rise .8s .1s cubic-bezier(.2,.7,.2,1) both}
+.al-card .logo{display:inline-flex;margin-bottom:1.75rem}
+.al-card h1{font-size:2rem;margin:0 0 .4rem}
+.al-card .sub{color:var(--color-muted);margin:0 0 1.75rem}
+.al-form-fields{display:grid;gap:1.1rem}
+.al-pw{position:relative}.al-pw input{padding-right:3rem}
+.al-eye{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);width:40px;height:40px;display:grid;place-items:center;border:0;background:none;color:var(--color-muted);cursor:pointer;border-radius:8px}
+.al-eye:hover{color:var(--color-blue-500);background:rgba(var(--color-blue-rgb),.08)}
+.al-eye svg{width:20px;height:20px}
+.al-card .btn{margin-top:.5rem}
+.al-note{display:flex;gap:.75rem;margin-top:1.5rem;padding:1rem;background:#F3F6FC;border-radius:12px;font-size:.85rem;line-height:1.55;color:var(--color-muted)}
+.al-note svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--color-blue-500)}
+.al-note p{margin:0}.al-note b{color:var(--color-navy-900)}
+.al-back{margin-top:1.5rem;text-align:center;font-size:.9rem;color:var(--color-muted)}
+</style>
+</head>
+<body class="al-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main" class="al">
+  <section class="al-art">
+    <svg class="bg" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="ab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="alg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5B84FF"/><stop offset="1" stop-color="#5EE6C0"/></linearGradient>
+<pattern id="gp" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="800" height="900" fill="url(#gp)"/><g fill="url(#ab)"><rect x="40" y="810" width="46" height="90" rx="4"/><rect x="124" y="760" width="46" height="140" rx="4"/><rect x="208" y="790" width="46" height="110" rx="4"/><rect x="292" y="710" width="46" height="190" rx="4"/><rect x="376" y="740" width="46" height="160" rx="4"/><rect x="460" y="660" width="46" height="240" rx="4"/><rect x="544" y="690" width="46" height="210" rx="4"/><rect x="628" y="610" width="46" height="290" rx="4"/><rect x="712" y="560" width="46" height="340" rx="4"/></g>
+<path class="al-line" pathLength="1" d="M0 730C100 710 160 650 240 660S380 570 460 590 600 480 700 440 780 390 800 370" fill="none" stroke="url(#alg)" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(640 170)"><g class="fl "><circle r="78" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="60" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/><text y="21" text-anchor="middle" font-size="64" font-weight="700" fill="#fff" fill-opacity=".55" font-family="Sora,sans-serif">₿</text></g></g><g transform="translate(130 300)"><g class="fl b"><circle r="52" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="40" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/><text y="14" text-anchor="middle" font-size="44" font-weight="700" fill="#fff" fill-opacity=".55" font-family="Sora,sans-serif">$</text></g></g><g transform="translate(450 430)"><g class="fl c"><circle r="40" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="31" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/><text y="12" text-anchor="middle" font-size="36" font-weight="700" fill="#fff" fill-opacity=".55" font-family="Sora,sans-serif">Ξ</text></g></g></svg>
+    <div><span class="logo" aria-label="Vantrex Market, admin"><span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="22.5" r="1.9" fill="currentColor"/></svg></span><span class="logo__text">Vantrex<em>Admin</em></span></span></div>
+    <div>
+      <h2>Run Vantrex Market with clarity and control.</h2>
+      <p>One secure workspace for deposits, withdrawals, identity checks and customer support.</p>
+      <ul class="al-points">
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M6.5 10.2l2.4 2.4 4.6-5"/></svg>Review deposits and withdrawals</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M6.5 10.2l2.4 2.4 4.6-5"/></svg>Verify customer identities (KYC)</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M6.5 10.2l2.4 2.4 4.6-5"/></svg>Manage users, plans and messages</li>
+      </ul>
+    </div>
+    <p class="al-small">Restricted area. Authorized personnel only.</p>
+  </section>
+
+  <section class="al-form">
+    <svg class="bg2" viewBox="0 0 440 440" aria-hidden="true"><g fill="none" stroke="#3B6CFF" stroke-opacity=".28" stroke-width="2"><circle cx="300" cy="300" r="120"/><circle cx="300" cy="300" r="94"/><circle cx="120" cy="150" r="70"/><circle cx="120" cy="150" r="52"/></g><g fill="#3B6CFF" fill-opacity=".3" font-family="Sora,sans-serif" font-weight="700" text-anchor="middle"><text x="300" y="332" font-size="96">₿</text><text x="120" y="176" font-size="68">$</text></g></svg>
+    <div class="al-card">
+      <span class="logo" aria-label="Vantrex Market, admin"><span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="22.5" r="1.9" fill="currentColor"/></svg></span><span class="logo__text">Vantrex<em>Admin</em></span></span>
+      <h1>Admin access</h1>
+      <p class="sub">Sign in with your administrator credentials to continue.</p>
+      <!--
+        NO REAL AUTHENTICATION YET. js/main.js intercepts the submit. When Django is wired up:
+        remove `novalidate` and data-validate, add action="/admin/login/" plus the CSRF token.
+        The view must verify credentials, rate-limit failed attempts, issue a session cookie
+        scoped to /admin/, and redirect to admin-dashboard.html on success.
+      -->
+      <form class="al-form-fields" data-validate data-form-note-text="Sign-in is handled by the server once the backend is connected." novalidate>
+        <div class="field">
+          <label for="admin-email">Email address</label>
+          <input id="admin-email" name="email" type="email" autocomplete="username" placeholder="name@vantrexmarket.com" required>
+          <span class="field__error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="admin-password">Password</label>
+          <div class="al-pw">
+            <input id="admin-password" name="password" type="password" autocomplete="current-password" placeholder="Your admin password" required>
+            <button class="al-eye" type="button" aria-label="Show password" data-eye><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          </div>
+          <span class="field__error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Sign in to admin</button>
+        <p class="form-note" data-form-note role="status"></p>
+      </form>
+      <div class="al-note" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6l7-3z"/></svg>
+        <p><b>Authorized personnel only.</b> Use your own administrator credentials and never share them. If you are locked out, contact the platform owner.</p>
+      </div>
+      <p class="al-back">Not an administrator? <a href="index.html">Return to the main site</a></p>
+    </div>
+  </section>
+</main>
+<script src="js/main.js" defer></script>
+<script>
+document.querySelector('[data-eye]').addEventListener('click',function(){var i=document.getElementById('admin-password'),s=i.type==='password';i.type=s?'text':'password';this.setAttribute('aria-label',s?'Hide password':'Show password');});
+</script>
+</body>
+</html>

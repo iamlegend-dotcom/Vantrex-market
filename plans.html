@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investment Plans — Vantrex Market</title>
+<meta name="description" content="Compare Vantrex Market investment plans: Starter from $250, Growth from $2,500, Elite from $25,000. Zero management fee on every tier, withdrawal access from day one.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/modern.css">
+</head>
+<body>
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     HEADER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+
+    <a class="logo" href="index.html" aria-label="Vantrex Market — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9"
+                fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+          <path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor"
+                stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="22.5" r="1.9" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo__text">Vantrex<em>Market</em></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="plans.html" aria-current="page">Plans</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="market.html">Market</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button type="button" class="btn btn--ghost btn--block" data-wallet-open>Connect Wallet</button>
+        <a class="btn btn--primary btn--block" href="auth.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="btn btn--ghost" data-wallet-open>Connect Wallet</button>
+      <a class="btn btn--primary" href="auth.html">Sign Up</a>
+    </div>
+
+    <button type="button" class="nav-toggle" id="navToggle"
+            aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HERO
+       ========================================================== -->
+  <section class="page-hero page-hero--plans">
+    <div class="container page-hero__inner">
+      <h1>Investment plans</h1>
+      <p class="lead">
+        Three tiers, one fee structure. Every plan carries the same zero management fee —
+        what changes is the entry amount, the assets you can hold, and how closely we report.
+      </p>
+      <p class="page-hero__meta">
+        Entry amounts and feature availability are indicative and may change. Nothing on this
+        page is a promise of return, and no plan guarantees a profit.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       PLAN CARDS — full detail
+       ========================================================== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>Choose the tier that matches your horizon</h2>
+        <p class="lead">
+          You can move between tiers at any time. There is no lock-in period and no exit fee —
+          the only cost of switching is the network fee on any withdrawal you make.
+        </p>
+      </div>
+
+      <div class="plan-grid">
+
+        <article class="plan">
+          <h3 class="plan__name">Starter</h3>
+          <p class="plan__amount"><span class="plan__from">from</span> $250</p>
+          <p class="plan__desc">
+            For first-time investors testing the water with a small allocation over a
+            6–12 month horizon.
+          </p>
+          <ul class="plan__list">
+            <li>Bitcoin and Ethereum portfolios</li>
+            <li>Monthly performance statement</li>
+            <li>Standard email support</li>
+            <li>Withdraw any time, no lock-in</li>
+            <li>Two-factor authentication included</li>
+          </ul>
+          <a class="btn btn--outline btn--block" href="auth.html">Open a Starter account</a>
+        </article>
+
+        <article class="plan plan--featured">
+          <span class="plan__flag">Most chosen</span>
+          <h3 class="plan__name">Growth</h3>
+          <p class="plan__amount"><span class="plan__from">from</span> $2,500</p>
+          <p class="plan__desc">
+            For investors building a position over a 12–24 month horizon and wanting
+            regular visibility on how it's tracking.
+          </p>
+          <ul class="plan__list">
+            <li>Everything in Starter</li>
+            <li>Expanded asset selection — BTC, ETH, SOL, ADA</li>
+            <li>Weekly reporting</li>
+            <li>Rebalancing alerts when allocation drifts</li>
+            <li>Priority support queue</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="auth.html">Open a Growth account</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__name">Elite</h3>
+          <p class="plan__amount"><span class="plan__from">from</span> $25,000</p>
+          <p class="plan__desc">
+            For larger allocations that need dedicated reporting, a named contact, and
+            exportable data.
+          </p>
+          <ul class="plan__list">
+            <li>Everything in Growth</li>
+            <li>Full supported asset list</li>
+            <li>Custom reporting and API export</li>
+            <li>Dedicated account manager</li>
+            <li>Quarterly strategy review</li>
+          </ul>
+          <a class="btn btn--outline btn--block" href="contact.html">Speak to the team</a>
+        </article>
+
+      </div>
+
+      <p class="section__note">
+        Tier features, entry amounts, and asset availability may change over time. Confirm final terms in your account agreement before funding.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       COMPARISON TABLE
+       ========================================================== -->
+  <section class="section section--alt">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>Compare the tiers line by line</h2>
+        <p class="lead">
+          The differences between plans are about access and reporting depth — not about
+          different fee takes or different asset performance.
+        </p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="compare">
+          <caption>
+            Plan comparison
+            <span>Scroll horizontally on smaller screens to see all columns.</span>
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col">Starter<small>from $250</small></th>
+              <th scope="col">Growth<small>from $2,500</small></th>
+              <th scope="col">Elite<small>from $25,000</small></th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <th scope="row">Minimum entry</th>
+              <td><strong>$250</strong></td>
+              <td><strong>$2,500</strong></td>
+              <td><strong>$25,000</strong></td>
+            </tr>
+
+            <tr>
+              <th scope="row">Assets available</th>
+              <td><strong>BTC, ETH</strong><em>Core pair</em></td>
+              <td><strong>BTC, ETH, SOL, ADA</strong><em>Expanded set</em></td>
+              <td><strong>Full supported list</strong><em>All listed assets</em></td>
+            </tr>
+
+            <tr>
+              <th scope="row">Reporting frequency</th>
+              <td>Monthly statement</td>
+              <td>Weekly report</td>
+              <td>Weekly + custom export</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Rebalancing alerts</th>
+              <td class="compare__no" aria-label="Not included">—</td>
+              <td class="compare__yes">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.6 3.6L15.5 6.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="sr-only">Included</span>
+              </td>
+              <td class="compare__yes">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.6 3.6L15.5 6.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="sr-only">Included</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row">Dedicated account manager</th>
+              <td class="compare__no" aria-label="Not included">—</td>
+              <td class="compare__no" aria-label="Not included">—</td>
+              <td class="compare__yes">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.6 3.6L15.5 6.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="sr-only">Included</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row">API data export</th>
+              <td class="compare__no" aria-label="Not included">—</td>
+              <td class="compare__no" aria-label="Not included">—</td>
+              <td class="compare__yes">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.6 3.6L15.5 6.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="sr-only">Included</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row">Support</th>
+              <td>Standard email<em>1 business day</em></td>
+              <td>Priority queue<em>Same business day</em></td>
+              <td>Named contact<em>Direct line</em></td>
+            </tr>
+
+            <tr>
+              <th scope="row">Minimum holding period</th>
+              <td>None</td>
+              <td>None</td>
+              <td>None</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Withdrawal access</th>
+              <td>Any time</td>
+              <td>Any time</td>
+              <td>Any time</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Management fee</th>
+              <td><strong>None</strong><em>0% of assets</em></td>
+              <td><strong>None</strong><em>0% of assets</em></td>
+              <td><strong>None</strong><em>0% of assets</em></td>
+            </tr>
+
+            <tr>
+              <th scope="row">Performance fee</th>
+              <td><strong>None</strong></td>
+              <td><strong>None</strong></td>
+              <td><strong>None</strong></td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-scroll__hint">Scroll the table sideways to compare all three tiers.</p>
+
+      <p class="section__note">
+        Network and blockchain withdrawal fees
+        are charged at cost and vary with chain congestion. No fee schedule on this page
+        overrides the terms in your account agreement.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       WHAT EVERY PLAN INCLUDES
+       ========================================================== -->
+  <section class="section">
+    <div class="container split">
+
+      <div>
+        <h2>What every account gets, on every tier</h2>
+        <p class="lead" style="margin-top: var(--space-4);">
+          The tier you choose changes how much you can hold and how often we report. It does
+          not change how your account is secured or whether you can get your money out.
+        </p>
+
+        <ul class="checklist checklist--two" style="margin-top: var(--space-6);">
+          <li>
+            <b>Two-factor authentication</b>
+            Required on every account, no exceptions, no opt-out.
+          </li>
+          <li>
+            <b>Withdrawal access from day one</b>
+            No lock-in window and no minimum holding period on any tier.
+          </li>
+          <li>
+            <b>Segregated custody</b>
+            Client assets held separately from company funds.
+          </li>
+          <li>
+            <b>Cold-storage majority</b>
+            The bulk of assets held offline in multi-signature wallets.
+          </li>
+          <li>
+            <b>Full transaction history</b>
+            Every deposit, allocation, and withdrawal, exportable as CSV.
+          </li>
+          <li>
+            <b>No performance fee</b>
+            We don't take a cut of gains. Our revenue comes from the fee schedule only.
+          </li>
+        </ul>
+      </div>
+
+      <aside class="split__aside">
+        <h3>At a glance</h3>
+        <dl>
+          <dt>Entry from</dt>
+          <dd>$250 <span>Starter tier</span></dd>
+
+          <dt>Management fee</dt>
+          <dd>0% <span>All tiers</span></dd>
+
+          <dt>Performance fee</dt>
+          <dd>0% <span>All tiers</span></dd>
+
+          <dt>Minimum holding period</dt>
+          <dd>None <span>Withdraw any time</span></dd>
+
+          <dt>Supported assets</dt>
+          <dd>4+ <span>Expands with tier</span></dd>
+
+          <dt>Settlement time</dt>
+          <dd>1–3 days <span>Subject to chain confirmation</span></dd>
+        </dl>
+        <p class="section__note" style="margin-top: var(--space-5);">
+          Settlement time depends on blockchain confirmation and may vary with network congestion.
+        </p>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FEE TRANSPARENCY
+       ========================================================== -->
+  <section class="section section--alt section--tight">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>Where the money goes</h2>
+        <p class="lead">
+          Most platforms make their margin invisible. Here is the whole fee schedule, in
+          plain language, on one screen.
+        </p>
+      </div>
+
+      <div class="grid-3">
+
+        <div class="mini">
+          <h3>Management fee</h3>
+          <p>
+            Zero. We do not take a percentage of your balance each year, so a flat market
+            doesn't quietly erode your position.
+          </p>
+        </div>
+
+        <div class="mini">
+          <h3>Performance fee</h3>
+          <p>
+            Zero. We do not take a share of gains. Your upside is not reduced by our cut,
+            and your downside is not cushioned by it either.
+          </p>
+        </div>
+
+        <div class="mini">
+          <h3>Network fees</h3>
+          <p>
+            Charged at cost, passed through with no markup. These vary with blockchain
+            congestion and are shown before you confirm any withdrawal.
+          </p>
+        </div>
+
+      </div>
+
+      <p class="section__note">
+        Our fee schedule is a standing commitment. Confirm it against your account agreement before you fund.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       RISK / SUITABILITY NOTE
+       ========================================================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="note-band">
+        <h3>Before you choose a plan</h3>
+        <p>
+          Crypto assets are volatile. A plan tier determines your access and reporting — it
+          does not reduce market risk, and it does not change the fact that the value of your
+          holdings can fall as well as rise.
+        </p>
+        <ul>
+          <li>You can lose some or all of what you invest. Never invest money you need in the short term.</li>
+          <li>Past performance of any asset or portfolio is not indicative of future results.</li>
+          <li>No tier on this page offers a guaranteed or fixed return.</li>
+          <li>If you are unsure whether crypto fits your circumstances, seek independent advice.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FAQ TEASER
+       ========================================================== -->
+  <section class="section section--alt">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>Common questions about plans</h2>
+        <p class="lead">
+          The short answers. The full FAQ covers security, fees, withdrawals, and minimums
+          in more detail.
+        </p>
+      </div>
+
+      <div class="accordion" data-accordion>
+
+        <details class="accordion__item">
+          <summary>Can I change plans later?</summary>
+          <div class="accordion__body">
+            <p>
+              Yes. You can move up or down a tier at any time from your dashboard, and there
+              is no switching fee. If you move down and your balance is above the new tier's
+              typical range, nothing is liquidated — you simply stop receiving the additional
+              reporting that came with the higher tier.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion__item">
+          <summary>What happens if I want my money back?</summary>
+          <div class="accordion__body">
+            <p>
+              You can request a withdrawal at any time from any tier. We process requests
+              within one business day, and the funds typically arrive once the blockchain
+              confirms the transaction — usually one to three days depending on the asset and
+              current network congestion.
+            </p>
+            <p>
+              Withdrawals are returned at the market value at the time of sale, which may be
+              more or less than you originally deposited.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion__item">
+          <summary>Why is there no performance fee?</summary>
+          <div class="accordion__body">
+            <p>
+              Because a performance fee creates a misalignment. If we take a share of gains,
+              we are rewarded for volatility even when the net result for you is flat or
+              negative. Charging only on the fee schedule means our incentive is to keep the
+              platform secure and the reporting accurate.
+            </p>
+          </div>
+        </details>
+
+      </div>
+
+      <p class="section__footLink">
+        <a class="link" href="faq.html">Read the full FAQ</a>
+      </p>
+
+    </div>
+  </section>
+
+  <section class="section section--alt" id="scenario">
+    <div class="container">
+      <div class="section__head">
+        <h2>See how a market move could affect your position</h2>
+        <p class="lead">A what-if tool, not a forecast. Choose an amount and a market move to see the range of outcomes, down as well as up.</p>
+      </div>
+      <div class="calc" data-calc>
+        <div>
+          <label for="calc-amount">Amount (USD)</label>
+          <input id="calc-amount" type="number" min="250" step="50" value="1000" inputmode="decimal">
+          <label for="calc-move">Market move over your holding period <output data-calc-out>0%</output></label>
+          <input id="calc-move" type="range" min="-60" max="60" step="5" value="0">
+          <div class="calc__chips"><button type="button" data-move="-30">Falls 30%</button><button type="button" data-move="0">Flat</button><button type="button" data-move="30">Rises 30%</button></div>
+        </div>
+        <div class="calc__result" aria-live="polite">
+          <span class="calc__label">Illustrative value</span>
+          <strong data-calc-value>$1,000.00</strong>
+          <span class="calc__delta" data-calc-delta>No change</span>
+          <p class="calc__note" data-calc-note>No management or performance fees. Market prices and network fees are not included. This is an illustration, not a promise of return.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function(){var a=document.getElementById('calc-amount'),m=document.getElementById('calc-move'),o=document.querySelector('[data-calc-out]'),v=document.querySelector('[data-calc-value]'),d=document.querySelector('[data-calc-delta]'),n=document.querySelector('[data-calc-note]');if(!a||!m)return;
+  var base=n.textContent,f=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+  function run(){var x=parseFloat(a.value),p=parseFloat(m.value);o.textContent=(p>0?'+':'')+p+'%';if(!(x>0)){v.textContent='$0.00';d.textContent='Enter an amount';d.className='calc__delta';return;}
+  var r=x*(1+p/100),c=r-x;v.textContent=f.format(r);d.textContent=p===0?'No change':(c>0?'+':'')+f.format(c)+' ('+(p>0?'+':'')+p+'%)';d.className='calc__delta'+(p>0?' is-up':p<0?' is-down':'');n.textContent=x<250?'Plans start at $250. '+base:base;}
+  a.addEventListener('input',run);m.addEventListener('input',run);[].forEach.call(document.querySelectorAll('[data-move]'),function(b){b.addEventListener('click',function(){m.value=b.dataset.move;run();});});run();})();
+  </script>
+
+  <!-- ==========================================================
+       FINAL CTA
+       ========================================================== -->
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <div>
+        <h2 class="cta-band__title">Open an account from $250.</h2>
+        <p class="cta-band__text">
+          No lock-in, no management fee, withdrawal access from the day you fund. Fund it
+          when you're ready and keep full control of the exit.
+        </p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary btn--lg" href="auth.html">Create your account</a>
+        <a class="btn btn--ghostOnDark btn--lg" href="contact.html">Ask a question first</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<footer class="vf" role="contentinfo">
+    <div class="container">
+      <div class="vf__grid">
+        <div class="vf__brand"><a class="vf__logo" href="index.html">Vantrex Market</a><p>A crypto investment platform built on clear pricing, transparent reporting and your control over when you invest and withdraw.</p></div>
+        <nav aria-label="Platform"><h4>Platform</h4><ul><li><a href="plans.html">Investment Plans</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="market.html">Market Overview</a></li><li><a href="auth.html">Sign Up / Log In</a></li></ul></nav>
+        <nav aria-label="Company"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <nav aria-label="Legal"><h4>Legal</h4><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="risk-disclosure.html">Risk Disclosure</a></li><li><a href="aml-policy.html">AML Policy</a></li></ul></nav>
+        <div><h4>Support</h4><ul><li><a href="mailto:support@vantrexmarket.com">support@vantrexmarket.com</a></li><li>Weekdays, replies within one business day</li><li><a href="contact.html">Contact form</a></li></ul></div>
+      </div>
+      <p class="vf__risk"><b>Risk warning.</b> Cryptocurrency investments carry a high level of risk. The value of digital assets can fall as well as rise, no plan guarantees a return, and you may lose some or all of your capital. Past performance is not a reliable indicator of future results. Only invest money you can afford to lose.</p>
+      <div class="vf__bottom"><span>&copy; 2026 Vantrex Market. All rights reserved.</span><span>Digital assets are not covered by bank deposit protection.</span></div>
+    </div>
+    <div class="vf__mark" aria-hidden="true" data-reveal>
+      <svg width="0" height="0" style="position:absolute" focusable="false"><defs><linearGradient id="vfMarkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FE9D0" stop-opacity=".5"/><stop offset="1" stop-color="#5B84FF" stop-opacity=".22"/></linearGradient></defs></svg>
+      <div class="container">
+        <svg class="d" viewBox="0 0 1000 196" focusable="false"><text x="0" y="188" font-family="Sora, Inter, system-ui, sans-serif" font-weight="800" font-size="244" fill="url(#vfMarkFill)" stroke="#5EE6C0" stroke-width="1.2" lengthAdjust="spacing" textLength="1000">Vantrex</text></svg>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/ticker.js" defer></script>
+<script src="js/walletModal.js" defer></script>
+
+<script src="js/support-widget.js" defer></script>
+</body>
+</html>

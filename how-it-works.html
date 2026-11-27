@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How It Works — Vantrex Market</title>
+<meta name="description" content="Four steps from sign-up to first position: create an account, fund your wallet, choose a plan, track your growth. No lock-in, no management fee, withdrawal access from day one.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/modern.css">
+</head>
+<body>
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     HEADER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+
+    <a class="logo" href="index.html" aria-label="Vantrex Market — home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="9"
+                fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+          <path d="M9.5 11.5 16 22.5l6.5-11" fill="none" stroke="currentColor"
+                stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="22.5" r="1.9" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo__text">Vantrex<em>Market</em></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="plans.html">Plans</a></li>
+        <li><a href="how-it-works.html" aria-current="page">How It Works</a></li>
+        <li><a href="market.html">Market</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button type="button" class="btn btn--ghost btn--block" data-wallet-open>Connect Wallet</button>
+        <a class="btn btn--primary btn--block" href="auth.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="btn btn--ghost" data-wallet-open>Connect Wallet</button>
+      <a class="btn btn--primary" href="auth.html">Sign Up</a>
+    </div>
+
+    <button type="button" class="nav-toggle" id="navToggle"
+            aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HERO
+       ========================================================== -->
+  <section class="page-hero page-hero--how">
+    <div class="container page-hero__inner">
+      <h1>How Vantrex Market works</h1>
+      <p class="lead">
+        Four steps from signing up to holding your first position. There is no onboarding
+        call, no minimum account age, and no lock-in period at any stage.
+      </p>
+      <p class="page-hero__meta">
+        The walkthrough below describes the account-opening and funding flow. It is not
+        investment advice and does not describe a guaranteed outcome.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       JOURNEY RAIL
+       ========================================================== -->
+  <div class="journey" aria-hidden="true">
+    <div class="container">
+      <div class="journey__inner">
+        <div class="journey__stop">
+          <span class="journey__dot">1</span>
+          <span class="journey__label">Create account</span>
+          <span class="journey__meta">~5 minutes</span>
+        </div>
+        <div class="journey__stop">
+          <span class="journey__dot">2</span>
+          <span class="journey__label">Fund wallet</span>
+          <span class="journey__meta">Depends on network</span>
+        </div>
+        <div class="journey__stop">
+          <span class="journey__dot">3</span>
+          <span class="journey__label">Choose a plan</span>
+          <span class="journey__meta">~2 minutes</span>
+        </div>
+        <div class="journey__stop">
+          <span class="journey__dot">4</span>
+          <span class="journey__label">Track growth</span>
+          <span class="journey__meta">Ongoing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       THE FOUR STEPS
+       ========================================================== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>From zero to your first position</h2>
+        <p class="lead">
+          Every step below is reversible. You can close your account at any point before
+          funding, and withdraw in full at any point after.
+        </p>
+      </div>
+
+      <div class="step-blocks">
+
+        <!-- ---------- STEP 1 ---------- -->
+        <article class="step-block">
+          <div class="step-block__visual">
+            <div class="step-visual">
+              <svg viewBox="0 0 260 200" role="img" aria-label="A registration form with a confirmation checkmark">
+                <!-- Form card -->
+                <rect x="42" y="26" width="176" height="148" rx="12"
+                      fill="#FFFFFF" stroke="#0B1E3D" stroke-width="2" opacity=".14"/>
+                <!-- Field rows -->
+                <rect x="62" y="52" width="136" height="13" rx="4" fill="#0B1E3D" opacity=".10"/>
+                <rect x="62" y="77" width="136" height="13" rx="4" fill="#0B1E3D" opacity=".10"/>
+                <rect x="62" y="102" width="92"  height="13" rx="4" fill="#2E63B8" opacity=".32"/>
+                <!-- Submit button -->
+                <rect x="62" y="130" width="88" height="24" rx="6" fill="#2E63B8"/>
+                <!-- Confirmation badge -->
+                <circle cx="203" cy="152" r="27" fill="#1C7A6E"/>
+                <path d="M190 152.5 199 161.5 216 143"
+                      fill="none" stroke="#FFFFFF" stroke-width="3.2"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="step-block__body">
+            <p class="step-block__kicker"><i>1</i> Create your account</p>
+            <h3>Register with an email, then lock it down</h3>
+            <p>
+              Sign up with an email address and a password. You'll confirm the address
+              immediately, and set up two-factor authentication before you can fund the
+              account.
+            </p>
+            <ul class="step-block__list">
+              <li>Email and password only — no phone number required</li>
+              <li>Two-factor authentication enforced before first deposit</li>
+              <li>No credit check, no minimum income, no onboarding call</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ---------- STEP 2 ---------- -->
+        <article class="step-block">
+          <div class="step-block__visual">
+            <div class="step-visual">
+              <svg viewBox="0 0 260 200" role="img" aria-label="A wallet receiving an incoming deposit">
+                <!-- Incoming coin -->
+                <circle cx="130" cy="34" r="17" fill="#1C7A6E"/>
+                <path d="M130 26v15M124 33h12" fill="none" stroke="#FFFFFF"
+                      stroke-width="2.4" stroke-linecap="round"/>
+                <!-- Arrow into wallet -->
+                <path d="M130 58v26m-7-8 7 8 7-8" fill="none" stroke="#2E63B8"
+                      stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Wallet body -->
+                <rect x="46" y="98" width="168" height="80" rx="12"
+                      fill="#0B1E3D" opacity=".035"/>
+                <rect x="46" y="98" width="168" height="80" rx="12"
+                      fill="none" stroke="#0B1E3D" stroke-width="2" opacity=".14"/>
+                <!-- Wallet flap -->
+                <path d="M46 122h168" stroke="#0B1E3D" stroke-width="1.6" opacity=".10"/>
+                <!-- Balance pill -->
+                <rect x="66" y="134" width="66" height="10" rx="3" fill="#0B1E3D" opacity=".10"/>
+                <rect x="66" y="150" width="42" height="8"  rx="3" fill="#0B1E3D" opacity=".06"/>
+                <!-- Card slot -->
+                <circle cx="190" cy="145" r="11" fill="#2E63B8" opacity=".14"/>
+                <circle cx="190" cy="145" r="5"  fill="#2E63B8"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="step-block__body">
+            <p class="step-block__kicker"><i>2</i> Fund your wallet</p>
+            <h3>Deposit crypto to your assigned address</h3>
+            <p>
+              Your dashboard generates a deposit address for each supported asset. Send BTC,
+              ETH, or a supported stablecoin to that address, and the balance appears once the
+              network confirms the transaction.
+            </p>
+            <ul class="step-block__list">
+              <li>Deposit addresses are unique to your account</li>
+              <li>Minimum deposit is $250, or the equivalent in any supported asset</li>
+              <li>Confirmation typically takes 10–60 minutes depending on the chain</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ---------- STEP 3 ---------- -->
+        <article class="step-block">
+          <div class="step-block__visual">
+            <div class="step-visual">
+              <svg viewBox="0 0 260 200" role="img" aria-label="Three investment plan tiers with the middle one selected">
+                <!-- Starter card -->
+                <rect x="20" y="56" width="66" height="108" rx="9"
+                      fill="#FFFFFF" stroke="#0B1E3D" stroke-width="2" opacity=".14"/>
+                <rect x="30" y="70" width="44" height="8" rx="3" fill="#0B1E3D" opacity=".11"/>
+                <rect x="30" y="86" width="30" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+                <rect x="30" y="99" width="38" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+                <rect x="30" y="112" width="34" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+
+                <!-- Growth card (featured) -->
+                <rect x="97" y="38" width="66" height="126" rx="9"
+                      fill="#2E63B8" opacity=".06"/>
+                <rect x="97" y="38" width="66" height="126" rx="9"
+                      fill="none" stroke="#2E63B8" stroke-width="2"/>
+                <rect x="107" y="54" width="46" height="9" rx="3" fill="#2E63B8" opacity=".55"/>
+                <rect x="107" y="72" width="32" height="6" rx="3" fill="#2E63B8" opacity=".28"/>
+                <rect x="107" y="85" width="42" height="6" rx="3" fill="#2E63B8" opacity=".28"/>
+                <rect x="107" y="98" width="36" height="6" rx="3" fill="#2E63B8" opacity=".28"/>
+                <rect x="107" y="126" width="46" height="18" rx="5" fill="#2E63B8"/>
+
+                <!-- Elite card -->
+                <rect x="174" y="56" width="66" height="108" rx="9"
+                      fill="#FFFFFF" stroke="#0B1E3D" stroke-width="2" opacity=".14"/>
+                <rect x="184" y="70" width="44" height="8" rx="3" fill="#0B1E3D" opacity=".11"/>
+                <rect x="184" y="86" width="30" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+                <rect x="184" y="99" width="38" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+                <rect x="184" y="112" width="34" height="6" rx="3" fill="#0B1E3D" opacity=".07"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="step-block__body">
+            <p class="step-block__kicker"><i>3</i> Choose a plan</p>
+            <h3>Pick the tier that fits your horizon</h3>
+            <p>
+              Starter, Growth, or Elite. The tier determines your entry amount, how many
+              assets you can hold, and how often we report — not your fee rate, which is zero
+              on every plan.
+            </p>
+            <ul class="step-block__list">
+              <li>Entry from $250 on Starter, $2,500 on Growth, $25,000 on Elite</li>
+              <li>Change tier at any time from your dashboard</li>
+              <li>No lock-in and no switching fee on any tier</li>
+            </ul>
+            <p style="margin-top: var(--space-5);">
+              <a class="link" href="plans.html">Compare the plans in detail</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- ---------- STEP 4 ---------- -->
+        <article class="step-block">
+          <div class="step-block__visual">
+            <div class="step-visual">
+              <svg viewBox="0 0 260 200" role="img" aria-label="A portfolio chart trending upward">
+                <!-- Panel -->
+                <rect x="28" y="30" width="204" height="146" rx="12"
+                      fill="#FFFFFF" stroke="#0B1E3D" stroke-width="2" opacity=".14"/>
+                <!-- Gridlines -->
+                <path d="M50 60h160M50 92h160M50 124h160"
+                      stroke="#0B1E3D" stroke-width="1" opacity=".06"/>
+                <!-- Axis -->
+                <path d="M50 155h162" stroke="#0B1E3D" stroke-width="1.4" opacity=".10"/>
+                <!-- Trend line -->
+                <path d="M56 148 92 126 122 136 158 96 200 66"
+                      fill="none" stroke="#1C7A6E" stroke-width="3"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Endpoint -->
+                <circle cx="200" cy="66" r="11" fill="#1C7A6E" opacity=".16"/>
+                <circle cx="200" cy="66" r="5.5" fill="#1C7A6E"/>
+                <!-- Start point -->
+                <circle cx="56" cy="148" r="4" fill="#2E63B8"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="step-block__body">
+            <p class="step-block__kicker"><i>4</i> Track your growth</p>
+            <h3>Follow every position from one dashboard</h3>
+            <p>
+              Balances, active plans, deposits, and withdrawals all live in one place. The
+              reporting frequency depends on your tier — monthly on Starter, weekly on Growth
+              and Elite.
+            </p>
+            <ul class="step-block__list">
+              <li>Real-time balance view across all held assets</li>
+              <li>Full transaction history, exportable as CSV</li>
+              <li>Withdraw any time — no lock-in at any tier</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="section__note">
+        Timings shown on this page are typical estimates, not commitments. Blockchain
+        confirmation times depend on network conditions outside our control.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       TIMING SUMMARY
+       ========================================================== -->
+  <section class="section section--alt section--tight">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>How long each stage takes</h2>
+        <p class="lead">
+          Everything on our side is quick. The variable is the blockchain, which confirms
+          deposits and withdrawals at its own pace.
+        </p>
+      </div>
+
+      <div class="timing">
+        <div class="timing__item">
+          <span class="timing__value">Under 5 minutes</span>
+          <span class="timing__label">Create your account and set up two-factor authentication</span>
+        </div>
+        <div class="timing__item">
+          <span class="timing__value">10–60 minutes</span>
+          <span class="timing__label">Typical deposit confirmation, depending on the asset and network load</span>
+        </div>
+        <div class="timing__item">
+          <span class="timing__value">1–3 days</span>
+          <span class="timing__label">Withdrawal settlement, from request to funds arriving at your destination address</span>
+        </div>
+      </div>
+
+      <p class="section__note">
+        Withdrawal settlement times reflect standard network conditions. Congestion can extend
+        these windows, and the estimate shown in your dashboard at the time of request is the
+        authoritative figure.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       WHAT WE DON'T DO
+       ========================================================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="note-band">
+        <h3>What this process does not do</h3>
+        <p>
+          The steps above describe how you open and operate an account. They do not describe
+          an investment outcome, and none of them reduce the risk of holding crypto assets.
+        </p>
+        <ul>
+          <li>No step here guarantees a return, and no tier promises a fixed profit.</li>
+          <li>Funding your account does not protect your balance from market movements.</li>
+          <li>Choosing a higher tier does not change the volatility of the underlying assets.</li>
+          <li>If you are unsure whether crypto fits your circumstances, seek independent advice.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FAQ TEASER
+       ========================================================== -->
+  <section class="section section--alt">
+    <div class="container">
+
+      <div class="section__head">
+        <h2>Questions about getting started</h2>
+        <p class="lead">
+          Three of the most common ones. The full FAQ covers security, fees, withdrawals,
+          minimums, and account closure.
+        </p>
+      </div>
+
+      <div class="accordion" data-accordion>
+
+        <details class="accordion__item">
+          <summary>Do I need to complete identity verification before depositing?</summary>
+          <div class="accordion__body">
+            <p>
+              Yes, for anything beyond a small initial deposit. You can create an account and
+              explore the dashboard immediately, but a deposit above the verification threshold
+              requires a completed KYC check — a government ID and a proof of address.
+            </p>
+            <p>
+              Verification is usually reviewed within one business day. You'll see the status
+              update in your dashboard as it moves from pending to verified.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion__item">
+          <summary>What is the minimum I can start with?</summary>
+          <div class="accordion__body">
+            <p>
+              $250 on the Starter tier, or the equivalent in any supported asset at the time
+              of deposit. There is no maximum on the Elite tier, though very large deposits
+              are reviewed individually.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion__item">
+          <summary>Can I close my account and withdraw everything?</summary>
+          <div class="accordion__body">
+            <p>
+              Yes. You can request a full withdrawal at any time from any tier. We process
+              the request within one business day, and the funds arrive once the blockchain
+              confirms the transaction.
+            </p>
+            <p>
+              The amount you receive reflects the market value of your holdings at the time
+              of sale, which may be higher or lower than your original deposit.
+            </p>
+          </div>
+        </details>
+
+      </div>
+
+      <p class="section__footLink">
+        <a class="link" href="faq.html">Read the full FAQ</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FINAL CTA
+       ========================================================== -->
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <div>
+        <h2 class="cta-band__title">Ready to start at step one?</h2>
+        <p class="cta-band__text">
+          Create an account in under five minutes. Fund it when you're ready — there's no
+          obligation to deposit after signing up.
+        </p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary btn--lg" href="auth.html">Create your account</a>
+        <a class="btn btn--ghostOnDark btn--lg" href="plans.html">Compare plans first</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER  (shared — keep in sync across Phase 1 pages)
+     ============================================================ -->
+<footer class="vf" role="contentinfo">
+    <div class="container">
+      <div class="vf__grid">
+        <div class="vf__brand"><a class="vf__logo" href="index.html">Vantrex Market</a><p>A crypto investment platform built on clear pricing, transparent reporting and your control over when you invest and withdraw.</p></div>
+        <nav aria-label="Platform"><h4>Platform</h4><ul><li><a href="plans.html">Investment Plans</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="market.html">Market Overview</a></li><li><a href="auth.html">Sign Up / Log In</a></li></ul></nav>
+        <nav aria-label="Company"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <nav aria-label="Legal"><h4>Legal</h4><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="risk-disclosure.html">Risk Disclosure</a></li><li><a href="aml-policy.html">AML Policy</a></li></ul></nav>
+        <div><h4>Support</h4><ul><li><a href="mailto:support@vantrexmarket.com">support@vantrexmarket.com</a></li><li>Weekdays, replies within one business day</li><li><a href="contact.html">Contact form</a></li></ul></div>
+      </div>
+      <p class="vf__risk"><b>Risk warning.</b> Cryptocurrency investments carry a high level of risk. The value of digital assets can fall as well as rise, no plan guarantees a return, and you may lose some or all of your capital. Past performance is not a reliable indicator of future results. Only invest money you can afford to lose.</p>
+      <div class="vf__bottom"><span>&copy; 2026 Vantrex Market. All rights reserved.</span><span>Digital assets are not covered by bank deposit protection.</span></div>
+    </div>
+    <div class="vf__mark" aria-hidden="true" data-reveal>
+      <svg width="0" height="0" style="position:absolute" focusable="false"><defs><linearGradient id="vfMarkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FE9D0" stop-opacity=".5"/><stop offset="1" stop-color="#5B84FF" stop-opacity=".22"/></linearGradient></defs></svg>
+      <div class="container">
+        <svg class="d" viewBox="0 0 1000 196" focusable="false"><text x="0" y="188" font-family="Sora, Inter, system-ui, sans-serif" font-weight="800" font-size="244" fill="url(#vfMarkFill)" stroke="#5EE6C0" stroke-width="1.2" lengthAdjust="spacing" textLength="1000">Vantrex</text></svg>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/ticker.js" defer></script>
+<script src="js/walletModal.js" defer></script>
+
+</body>
+</html>
